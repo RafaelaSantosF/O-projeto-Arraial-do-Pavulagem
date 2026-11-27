@@ -14,10 +14,10 @@
   <meta property="og:title" content="Arraial do Pavulagem">
   <meta property="og:description"
     content="História, cortejo e registros do Arraial do Pavulagem em Belém do Pará.">
-  <meta property="og:image" content="assets/img/Banner.jpg">
+  <meta property="og:image" content="assets/Banner.jpg">
   <meta property="og:type" content="website">
 
-  <link rel="icon" href="assets/img/Logo.jpg" type="image/jpeg">
+  <link rel="icon" href="assets/Logo.jpg" type="image/jpeg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,7 +35,7 @@
     <nav class="menu" aria-label="Navegação principal">
       <div class="marca">
         <div class="logo">
-          <img src="assets/img/Logo.jpg" alt="Boi do Arraial">
+          <img src="assets/Logo.jpg" alt="Boi do Arraial">
         </div>
         <h1 class="marca-nome">Arraial do Pavulagem</h1>
       </div>
@@ -51,10 +51,8 @@
         <a href="#home">Início</a>
         <a href="#historia">História</a>
         <a href="#saberes">Saberes</a>
-        <a href="#cortejo">O Cortejo</a>
         <a href="#agenda">Agenda</a>
-        <a href="#som-movimento">Movimento</a>
-        <a href="#galeria">Galeria</a>
+        <a href="#som-movimento">Álbum</a>
       </div>
     </nav>
   </header>
@@ -62,7 +60,7 @@
   <main id="conteudo">
 
     <div class="banner-principal">
-      <img class="banner-img" src="./assets/img/Banner.jpg" alt="Cortejo do Arraial do Pavulagem em Belém">
+      <img class="banner-img" src="./assets/Banner.jpg" alt="Cortejo do Arraial do Pavulagem em Belém">
       <div class="banner-conteudo">
         <h2 class="banner-titulo">Arraial do Pavulagem</h2>
         <p class="banner-subtitulo">A Energia da Cultura Amazônica nas Ruas de Belém</p>
@@ -82,296 +80,421 @@
           </div>
 
           <div class="historia-texto">
-            <p>Criado em Belém do Pará por Ronaldo Silva e Júnior Soares, o <strong>Arraial do Pavulagem</strong> nasceu do desejo de celebrar e manter vivos os ritmos da cultura popular amazônica. No vocabulário paraense, 'pavulagem' significa charme, brilho e o orgulho alegre de mostrar quem se é.</p>
+            <p>Criado em Belém do Pará por Ronaldo Silva e Júnior Soares, o <strong>Arraial do Pavulagem</strong> nasceu do desejo de celebrar e manter vivos os ritmos da cultura popular amazônica. No vocabulário paraense, “pavulagem” significa charme, brilho e o orgulho alegre de mostrar quem se é.</p>
             <p>Hoje reconhecido como <strong>Patrimônio Cultural Imaterial</strong>, o movimento transforma as ruas do centro histórico em um grande palco a céu aberto, reunindo milhares de pessoas em cortejos gratuitos embalados por carimbó, retumbão, toada de boi e marujada.</p>
           </div>
 
           <figure class="historia-imagem">
-            <img class="historia-img" src="./assets/img/Historia.png"
+            <img class="historia-img" src="./assets/Historia.png"
               alt="Brincantes e instrumentos do Arraial do Pavulagem durante um cortejo" loading="lazy">
           </figure>
         </div>
       </div>
 
-      <div class="historia-painel historia-memoria">
-        <h3 class="memoria-titulo">Linha do tempo</h3>
-        <div class="historia-linha-unica">
-          <span class="grupo-label grupo-marcos">Marcos da história</span>
-          <ol class="linha-do-tempo" aria-label="Linha do tempo do Arraial do Pavulagem">
-            <li class="linha-item">
-              <span class="linha-bola" aria-hidden="true"></span>
-              <span class="linha-ano">1987</span>
-              <h4>O começo em Belém</h4>
-              <p>Ronaldo Silva e Júnior Soares criam o Arraial para celebrar os ritmos da cultura popular amazônica.</p>
-            </li>
-            <li class="linha-item">
-              <span class="linha-bola" aria-hidden="true"></span>
-              <span class="linha-ano">Anos seguintes</span>
-              <h4>O cortejo ganha as ruas</h4>
-              <p>Músicos, pernaltas e dançarinos transformam o boi, o batuque e o chapéu de fitas em símbolos da festa.</p>
-            </li>
-            <li class="linha-item">
-              <span class="linha-bola" aria-hidden="true"></span>
-              <span class="linha-ano">Reconhecimento</span>
-              <h4>Patrimônio Cultural Imaterial</h4>
-              <p>A manifestação passa a ser reconhecida como parte essencial da memória cultural do Pará.</p>
-            </li>
-            <li class="linha-item">
-              <span class="linha-bola" aria-hidden="true"></span>
-              <span class="linha-ano">Hoje</span>
-              <h4>Um palco a céu aberto</h4>
-              <p>Milhares de pessoas se encontram nos cortejos gratuitos do centro histórico de Belém.</p>
-            </li>
-          </ol>
+      <div class="historia-painel percurso-painel">
+        <header class="percurso-cabecalho">
+          <h3 class="memoria-titulo" id="percurso-titulo">Percurso das Décadas</h3>
+          <p class="percurso-subtitulo">Da criação do grupo ao cortejo que toma as ruas: quatro marcos da nossa história.</p>
+        </header>
 
-          <span class="grupo-label grupo-simbolos">Personagens e símbolos</span>
-          <div class="historia-pilares">
-            <article class="historia-pilar">
-              <span class="pilar-bola" aria-hidden="true"></span>
-              <h3>Batalhão da Estrela</h3>
-              <p>Centenas de brincantes voluntários — entre músicos, pernaltas e dançarinos — que ensaiam meses antes para dar som e alma ao cortejo.</p>
-            </article>
+        <nav class="percurso-stepper" aria-label="Marcos do percurso">
+          <div class="percurso-stepper-traco" aria-hidden="true"><span class="percurso-stepper-progresso"></span></div>
+          <button class="percurso-passo ativo" type="button" data-indice="0" aria-current="step"><span class="percurso-passo-numero">1.</span> 1987 <span class="percurso-passo-ponto" aria-hidden="true">•</span> O Começo</button>
+          <button class="percurso-passo" type="button" data-indice="1"><span class="percurso-passo-numero">2.</span> Anos 1990 <span class="percurso-passo-ponto" aria-hidden="true">•</span> O Cortejo</button>
+          <button class="percurso-passo" type="button" data-indice="2"><span class="percurso-passo-numero">3.</span> Anos 2000 <span class="percurso-passo-ponto" aria-hidden="true">•</span> Patrimônio</button>
+          <button class="percurso-passo" type="button" data-indice="3"><span class="percurso-passo-numero">4.</span> Hoje <span class="percurso-passo-ponto" aria-hidden="true">•</span> Céu Aberto</button>
+        </nav>
 
-            <article class="historia-pilar">
-              <span class="pilar-bola" aria-hidden="true"></span>
-              <h3>O Boi Pavulagem</h3>
-              <p>Símbolo maior da festa, o boi-bumbá com a estrela na testa conduz a multidão e celebra a força do Bumba Meu Boi amazônico.</p>
-            </article>
+        <p class="sr-only" aria-live="polite" data-percurso-status>Marco 1 de 4: 1987, O Começo.</p>
 
-            <article class="historia-pilar">
-              <span class="pilar-bola" aria-hidden="true"></span>
-              <h3>Chapéu de Fitas</h3>
-              <p>O grande ícone visual da manifestação: chapéus de palha decorados com fitas coloridas que balançam no ritmo da percussão.</p>
-            </article>
+        <div class="percurso-area">
+          <button class="percurso-seta percurso-seta--anterior" type="button" aria-label="Marco anterior">&#8249;</button>
+
+          <div class="percurso-trilha" tabindex="0" role="region" aria-label="Trilha horizontal dos marcos do Arraial do Pavulagem">
+            <svg class="percurso-cobra" width="2800" height="760" viewBox="0 0 2800 760" aria-hidden="true" focusable="false">
+              <path class="percurso-cobra-linha" d="M 100 370 C 220 370 280 250 440 250 C 600 250 740 490 1080 490 C 1420 490 1560 250 1720 250 C 1880 250 2020 490 2360 490 C 2470 490 2530 380 2640 380" fill="none" />
+              <g class="percurso-cobra-cabeca">
+                <circle cx="100" cy="370" r="28"></circle>
+                <circle class="percurso-cobra-olho" cx="112" cy="362" r="4"></circle>
+              </g>
+              <g class="percurso-cobra-cauda">
+                <path class="percurso-fita--vermelha" d="M 2640 380 C 2690 330 2730 300 2780 310"></path>
+                <path class="percurso-fita--amarela" d="M 2640 380 C 2700 370 2740 375 2790 380"></path>
+                <path class="percurso-fita--verde" d="M 2640 380 C 2690 430 2730 460 2780 450"></path>
+              </g>
+              <g class="percurso-chapeu" data-percurso-chapeu transform="translate(440 250)">
+                <g transform="translate(-32 -36)">
+                  <path class="percurso-chapeu-fita--vermelha" d="M 14 38 C 4 48 8 60 2 68"></path>
+                  <path class="percurso-chapeu-fita--verde" d="M 48 38 C 58 48 54 60 60 68"></path>
+                  <path class="percurso-chapeu-copa" d="M 14 38 C 16 12 46 12 48 38 Z"></path>
+                  <ellipse class="percurso-chapeu-aba" cx="31" cy="39" rx="32" ry="8"></ellipse>
+                  <path class="percurso-chapeu-laco" d="M 19 31 L 43 31"></path>
+                </g>
+              </g>
+            </svg>
+
+            <div class="percurso-marcos">
+              <article class="percurso-marco percurso-marco--cima ativo" data-indice="0" data-x="440" style="--marco-x: 440px;">
+                <div class="percurso-card">
+                  <span class="percurso-card-pino" aria-hidden="true"></span>
+                  <span class="linha-ano">1987</span>
+                  <h4>O começo em Belém</h4>
+                  <p>Ronaldo Silva e Júnior Soares criam o Arraial para celebrar os ritmos da cultura popular amazônica.</p>
+                  <button class="percurso-card-acao" type="button" data-percurso-destino="1">Avançar para Anos 1990 <span aria-hidden="true">&rarr;</span></button>
+                </div>
+              </article>
+
+              <article class="percurso-marco percurso-marco--baixo" data-indice="1" data-x="1080" style="--marco-x: 1080px;">
+                <div class="percurso-card">
+                  <span class="percurso-card-pino" aria-hidden="true"></span>
+                  <span class="linha-ano">Anos 1990</span>
+                  <h4>O cortejo ganha as ruas</h4>
+                  <p>Músicos, pernaltas e dançarinos transformam o boi, o batuque e o chapéu de fitas em símbolos da festa.</p>
+                  <button class="percurso-card-acao" type="button" data-percurso-destino="2">Avançar para Anos 2000 <span aria-hidden="true">&rarr;</span></button>
+                </div>
+              </article>
+
+              <article class="percurso-marco percurso-marco--cima" data-indice="2" data-x="1720" style="--marco-x: 1720px;">
+                <div class="percurso-card">
+                  <span class="percurso-card-pino" aria-hidden="true"></span>
+                  <span class="linha-ano">Anos 2000</span>
+                  <h4>Patrimônio Cultural Imaterial</h4>
+                  <p>A manifestação passa a ser reconhecida como parte essencial da memória cultural do Pará.</p>
+                  <button class="percurso-card-acao" type="button" data-percurso-destino="3">Avançar para Hoje <span aria-hidden="true">&rarr;</span></button>
+                </div>
+              </article>
+
+              <article class="percurso-marco percurso-marco--baixo" data-indice="3" data-x="2360" style="--marco-x: 2360px;">
+                <div class="percurso-card">
+                  <span class="percurso-card-pino" aria-hidden="true"></span>
+                  <span class="linha-ano">Hoje</span>
+                  <h4>Um palco a céu aberto</h4>
+                  <p>Milhares de pessoas se encontram nos cortejos gratuitos do centro histórico de Belém.</p>
+                  <button class="percurso-card-acao" type="button" data-percurso-destino="0">Recomeçar percurso <span aria-hidden="true">&#8635;</span></button>
+                </div>
+              </article>
+            </div>
           </div>
+
+          <button class="percurso-seta percurso-seta--proxima" type="button" aria-label="Próximo marco">&#8250;</button>
         </div>
       </div>
     </section>
 
     <section id="saberes" class="secao saberes revelar">
-      <div class="saberes-cabecalho">
-        <div class="saberes-titulo">
-          <svg class="saberes-icone" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-            <path fill="#0017e2"
-              d="M32 3l6.4 14.3 15.6 1.7-11.7 10.4 3.3 15.3L32 37.1 18.4 44.7l3.3-15.3L10 19l15.6-1.7z">
-            </path>
-            <path fill="#fcec05" d="M20 44l-7 14 9-5 5 10 5-12-5-2z"></path>
-            <path fill="#fcec05" d="M44 44l7 14-9-5-5 10-5-12 5-2z"></path>
-            <circle cx="32" cy="24" r="4" fill="#fcec05"></circle>
-          </svg>
-          <h2>Saberes, personagens e símbolos</h2>
-        </div>
-        <p>Toque nos símbolos para descobrir um pouco do imaginário que acompanha os cortejos do Pavulagem.</p>
-      </div>
-
-      <div class="saberes-layout">
-        <div class="saberes-cards">
-          <article class="saberes-card">
-            <h3>Saberes compartilhados</h3>
-            <p>Nos ensaios, passam de boca em boca os ritmos, os passos, os versos e os gestos que dão forma ao cortejo.</p>
-          </article>
-
-          <article class="saberes-card simbolo-card">
-            <button class="simbolo-botao" type="button" aria-expanded="false" aria-controls="detalhe-estrela">
-              <svg viewBox="0 0 24 24" width="40" height="40" aria-hidden="true" focusable="false">
-                <path fill="currentColor"
-                  d="M12 2l2.9 6.2 6.8.9-5 4.7 1.3 6.7L12 17.3 6 20.5l1.3-6.7-5-4.7 6.8-.9z">
-                </path>
-              </svg>
-              <span>Batalhão da Estrela</span>
-            </button>
-            <div class="simbolo-detalhe" id="detalhe-estrela" hidden>
-              <p>A estrela guia o batalhão e faz brilhar a presença coletiva de músicos, pernaltas e dançarinos nas ruas.</p>
-            </div>
-          </article>
-
-          <article class="saberes-card simbolo-card">
-            <button class="simbolo-botao" type="button" aria-expanded="false" aria-controls="detalhe-boi">
-              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                <path d="M5 6L3 3l4 2M19 6l2-3-4 2"></path>
-                <path d="M6 8c0-2.8 2.7-5 6-5s6 2.2 6 5v4c0 4-2.7 7-6 7s-6-3-6-7z"></path>
-                <circle cx="9.5" cy="11" r="1"></circle>
-                <circle cx="14.5" cy="11" r="1"></circle>
-                <path d="M10 15c1.2 1 2.8 1 4 0"></path>
-                <path d="M12 3l.8 1.7 1.9.2-1.4 1.3.4 1.8-1.7-1-1.7 1 .4-1.8-1.4-1.3 1.9-.2z"></path>
-              </svg>
-              <span>Boi Pavulagem</span>
-            </button>
-            <div class="simbolo-detalhe" id="detalhe-boi" hidden>
-              <p>Com a estrela na testa, o boi-bumbá conduz a multidão e celebra a força do Bumba Meu Boi amazônico.</p>
-            </div>
-          </article>
-
-          <article class="saberes-card simbolo-card">
-            <button class="simbolo-botao" type="button" aria-expanded="false" aria-controls="detalhe-chapeu">
-              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.8"
-                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-                <path d="M3 15c2-2 5.4-3 9-3s7 1 9 3c-2 2-5.4 3-9 3s-7-1-9-3z"></path>
-                <path d="M7 14c0-3.3 2.2-6 5-6s5 2.7 5 6"></path>
-                <path d="M9 12l-3-3M15 12l3-3"></path>
-              </svg>
-              <span>Chapéu de fitas</span>
-            </button>
-            <div class="simbolo-detalhe" id="detalhe-chapeu" hidden>
-              <p>As fitas coloridas balançam com a percussão e transformam o chapéu de palha em ícone visual da festa.</p>
-            </div>
-          </article>
-        </div>
-
-        <figure class="saberes-imagem">
-          <img src="./assets/img/Registro.webp" alt="Brincantes e ritmistas do Arraial do Pavulagem em cortejo"
-            loading="lazy">
-          <figcaption>O cortejo como memória viva do Pavulagem.</figcaption>
-        </figure>
-      </div>
-    </section>
-
-    <section id="cortejo" class="secao cortejo revelar">
       <div class="bandeirinhas" aria-hidden="true">
         <svg width="100%" height="26">
           <defs>
-            <pattern id="estrelas-cortejo" width="40" height="28" patternUnits="userSpaceOnUse">
-              <polygon fill="#0017e2"
+            <pattern id="estrelas-faixa-saberes" width="40" height="28" patternUnits="userSpaceOnUse">
+              <polygon fill="#ffeb3b"
                 points="10,5 12.12,11.09 18.56,11.22 13.42,15.11 15.29,21.28 10,17.6 4.71,21.28 6.58,15.11 1.44,11.22 7.88,11.09" />
-              <polygon fill="#f5c518"
+              <polygon fill="#ffffff"
                 points="30,5 32.12,11.09 38.56,11.22 33.42,15.11 35.29,21.28 30,17.6 24.71,21.28 26.58,15.11 21.44,11.22 27.88,11.09" />
             </pattern>
           </defs>
-          <rect width="100%" height="28" fill="url(#estrelas-cortejo)" />
+          <rect width="100%" height="28" fill="url(#estrelas-faixa-saberes)" />
         </svg>
       </div>
-
-      <h2>O Cortejo</h2>
-
-      <div class="cortejo-cards">
-        <article class="cortejo-card">
-          <span class="card-icone" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="4" width="18" height="18" rx="2" />
-              <line x1="16" y1="2" x2="16" y2="6" />
-              <line x1="8" y1="2" x2="8" y2="6" />
-              <line x1="3" y1="10" x2="21" y2="10" />
+      <div class="saberes-inner">
+        <div class="saberes-cabecalho">
+          <div class="saberes-titulo">
+            <svg class="saberes-icone" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="estrela-saberes" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#fff8c4"></stop>
+                  <stop offset="55%" stop-color="#ffeb3b"></stop>
+                  <stop offset="100%" stop-color="#ffc107"></stop>
+                </linearGradient>
+              </defs>
+              <path
+                d="M32 4l7.7 16.1 17.7 2.3-13 12.1 3.4 17.4L32 43.8 16.2 51.9l3.4-17.4-13-12.1 17.7-2.3z"
+                fill="url(#estrela-saberes)" stroke="#0d47a1" stroke-width="2.5" stroke-linejoin="round">
+              </path>
+              <path d="M32 10l4.2 8.8-4.2-1.6-4.2 1.6z" fill="#fffde7" fill-opacity="0.75"></path>
             </svg>
-          </span>
-          <h3>Como o cortejo acontece</h3>
-          <p>Brincantes, músicos e dançarinos ocupam as ruas do centro histórico em um cortejo gratuito e aberto a quem quiser acompanhar.</p>
-        </article>
+            <h2>Fotografia e registro</h2>
+          </div>
+          <p>Fotografias e memórias do cortejo em seis registros.</p>
+        </div>
 
-        <article class="cortejo-card">
-          <span class="card-icone" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 18V5l12-2v13" />
-              <circle cx="6" cy="18" r="3" />
-              <circle cx="18" cy="16" r="3" />
-            </svg>
-          </span>
-          <h3>Música e ritmos</h3>
-          <p>Carimbó, retumbão, toada de boi e marujada embalam o desfile, conduzidos pela percussão e pelo canto coletivo.</p>
-        </article>
+        <div class="saberes-filtros" role="group" aria-label="Exibir registros">
+          <button class="saberes-filtro" type="button" data-filtro="todos" aria-pressed="true">Registro</button>
+        </div>
 
-        <article class="cortejo-card">
-          <span class="card-icone" aria-hidden="true">
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2"
-              stroke-linecap="round" stroke-linejoin="round">
-              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
-              <circle cx="9" cy="7" r="4" />
-              <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-            </svg>
-          </span>
-          <h3>Como participar</h3>
-          <p>Você pode ir com a família, o namorado ou a namorada e os amigos, acompanhar o cortejo em pontos próximos ao percurso, usar roupas leves e ficar atento à segurança das ruas.</p>
-          <p>Se quiser participar dos ensaios, dançar ou aprender a coreografia para se preparar, acompanhe as redes sociais do Arraial do Pavulagem. Por lá você fica sabendo das datas e orientações e pode tirar suas dúvidas.</p>
-        </article>
+        <p class="saberes-contador" aria-live="polite">6 registros</p>
+
+        <div class="saberes-grade">
+          <article class="saberes-card" data-categoria="essenciais" data-tag=""
+            data-titulo="Batalhão da Estrela" data-imagem="./assets/Banner.jpg"
+            data-descricao="Músicos, pernaltas e dançarinos ensaiam juntos e abrem o cortejo. A estrela guia o grupo pelas ruas de Belém.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Batalhão da Estrela">
+              <img class="saberes-cartao-foto" src="./assets/Banner.jpg" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Batalhão da Estrela</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="essenciais" data-tag=""
+            data-titulo="Boi Pavulagem" data-imagem="./assets/Registro.png"
+            data-descricao="O boi-bumbá leva a estrela na testa e conduz a multidão. É o símbolo maior do Bumba Meu Boi amazônico.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Boi Pavulagem">
+              <img class="saberes-cartao-foto" src="./assets/Registro.png" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Boi Pavulagem</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="ritmos" data-tag=""
+            data-titulo="Batuque e canto" data-imagem="./assets/ARRAIAL-DO-PAVULAGEM-1_00806997_1_.jpg"
+            data-descricao="O batuque e o canto coletivo dão o ritmo da caminhada. A percussão é o coração do cortejo.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Batuque e canto">
+              <img class="saberes-cartao-foto" src="./assets/ARRAIAL-DO-PAVULAGEM-1_00806997_1_.jpg" alt=""
+                loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Batuque e canto</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="ritmos" data-tag=""
+            data-titulo="Carimbó e retumbão" data-imagem="./assets/Registro.webp"
+            data-descricao="Carimbó, retumbão e toada de boi embalam o desfile. São ritmos da cultura popular amazônica presentes no cortejo.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Carimbó e retumbão">
+              <img class="saberes-cartao-foto" src="./assets/Registro.webp" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Carimbó e retumbão</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="gestos" data-tag=""
+            data-titulo="Chapéu de fitas" data-imagem="./assets/Registro.jpg"
+            data-descricao="Chapéus de palha recebem fitas coloridas que balançam com a percussão. São um dos ícones visuais mais reconhecidos da festa.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Chapéu de fitas">
+              <img class="saberes-cartao-foto" src="./assets/Registro.jpg" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Chapéu de fitas</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="gestos" data-tag=""
+            data-titulo="Saberes compartilhados" data-imagem="./assets/Historia.png"
+            data-descricao="Nos ensaios, ritmos, passos e versos passam de boca em boca. Cada geração guarda e reinventa esse repertório.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Saberes compartilhados">
+              <img class="saberes-cartao-foto" src="./assets/Historia.png" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Saberes compartilhados</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+        </div>
+      </div>
+      <div class="bandeirinhas bandeirinhas-rodape" aria-hidden="true">
+        <svg width="100%" height="26">
+          <defs>
+            <pattern id="estrelas-faixa-saberes-baixo" width="40" height="28" patternUnits="userSpaceOnUse">
+              <polygon fill="#ffeb3b"
+                points="10,5 12.12,11.09 18.56,11.22 13.42,15.11 15.29,21.28 10,17.6 4.71,21.28 6.58,15.11 1.44,11.22 7.88,11.09" />
+              <polygon fill="#ffffff"
+                points="30,5 32.12,11.09 38.56,11.22 33.42,15.11 35.29,21.28 30,17.6 24.71,21.28 26.58,15.11 21.44,11.22 27.88,11.09" />
+            </pattern>
+          </defs>
+          <rect width="100%" height="28" fill="url(#estrelas-faixa-saberes-baixo)" />
+        </svg>
       </div>
     </section>
 
+    <dialog class="saberes-modal" aria-labelledby="saberes-modal-titulo">
+      <button class="saberes-modal-fechar" type="button" aria-label="Fechar detalhes">&times;</button>
+      <div class="saberes-modal-corpo">
+        <img class="saberes-modal-img" alt="">
+        <div class="saberes-modal-texto">
+          <span class="saberes-modal-tag"></span>
+          <h3 id="saberes-modal-titulo"></h3>
+          <p class="saberes-modal-descricao"></p>
+        </div>
+      </div>
+      <button class="saberes-modal-seta saberes-modal-anterior" type="button" aria-label="Item anterior">&#8249;</button>
+      <button class="saberes-modal-seta saberes-modal-proxima" type="button" aria-label="Próximo item">&#8250;</button>
+    </dialog>
+
     <section id="agenda" class="secao agenda revelar">
       <div class="agenda-cabecalho">
-        <h2>Agenda do Arraial</h2>
-        <p>Roteiro ilustrativo das etapas do dia; as datas e horários oficiais podem ser atualizados aqui.</p>
+        <h2>AGENDA DO ARRAIAL</h2>
+        <p>Roteiro ilustrativo das etapas do dia. A programação oficial será divulgada aqui.</p>
+      </div>
+
+      <div class="agenda-resumo" aria-label="Informações rápidas da agenda">
+        <div class="agenda-resumo-item">
+          <span class="agenda-resumo-etiqueta">Data</span>
+          <strong>Domingo</strong>
+          <span class="agenda-resumo-valor">Roteiro base / a confirmar</span>
+        </div>
+        <div class="agenda-resumo-item">
+          <span class="agenda-resumo-etiqueta">Horário de Início</span>
+          <strong>Concentração às 08h00</strong>
+          <span class="agenda-resumo-valor">Saída às 09h00</span>
+        </div>
+        <div class="agenda-resumo-item">
+          <span class="agenda-resumo-etiqueta">Onde Começa</span>
+          <strong>Praça da República</strong>
+          <span class="agenda-resumo-valor">Ponto inicial do cortejo</span>
+        </div>
+        <div class="agenda-resumo-item">
+          <span class="agenda-resumo-etiqueta">Onde Termina</span>
+          <strong>Praça Waldemar Henrique</strong>
+          <span class="agenda-resumo-valor">Encerramento do percurso</span>
+        </div>
       </div>
 
       <div class="agenda-grid">
         <div class="agenda-lista">
-          <h3>Programação do dia</h3>
-          <ol class="agenda-etapas">
-            <li>
-              <span class="agenda-etapa-numero">01</span>
-              <div>
-                <h4>Concentração</h4>
-                <p>Brincantes, músicos e o boi se reúnem no ponto de encontro.</p>
-              </div>
+          <h3>PROGRAMAÇÃO DO DIA</h3>
+          <ol class="agenda-etapas" role="list">
+            <li class="etapa-item" data-indice="0">
+              <button class="etapa-gatilho" type="button" aria-pressed="false">
+                <span class="etapa-numero">01</span>
+                <span class="etapa-conteudo">
+                  <span class="etapa-titulo">Onde Começa • Concentração (08h00 – 09h00)</span>
+                  <span class="etapa-texto">Início na Praça da República, onde brincantes, músicos, pernaltas e o boi se reúnem para aquecer, ajustar o chapéu de fitas e dar início à caminhada.</span>
+                </span>
+              </button>
             </li>
-            <li>
-              <span class="agenda-etapa-numero">02</span>
-              <div>
-                <h4>Saída do cortejo</h4>
-                <p>A banda inicia a caminhada e o cortejo ganha as ruas.</p>
-              </div>
+            <li class="etapa-item" data-indice="1">
+              <button class="etapa-gatilho" type="button" aria-pressed="false">
+                <span class="etapa-numero">02</span>
+                <span class="etapa-conteudo">
+                  <span class="etapa-titulo">Saída e Avanço (09h00)</span>
+                  <span class="etapa-texto">A banda puxa o cortejo pela Av. Presidente Vargas e o público acompanha nas ruas.</span>
+                </span>
+              </button>
             </li>
-            <li>
-              <span class="agenda-etapa-numero">03</span>
-              <div>
-                <h4>Pontos de passagem</h4>
-                <p>O grupo percorre as ruas e encontra o público ao longo do trajeto.</p>
-              </div>
+            <li class="etapa-item" data-indice="2">
+              <button class="etapa-gatilho" type="button" aria-pressed="false">
+                <span class="etapa-numero">03</span>
+                <span class="etapa-conteudo">
+                  <span class="etapa-titulo">Pontos de Passagem (Meio do trajeto)</span>
+                  <span class="etapa-texto">Trajeto pela Rua Municipalidade com encontros festivos e troca de energia com os brincantes.</span>
+                </span>
+              </button>
             </li>
-            <li>
-              <span class="agenda-etapa-numero">04</span>
-              <div>
-                <h4>Chegada</h4>
-                <p>O cortejo se reencontra no ponto final para o encerramento.</p>
-              </div>
+            <li class="etapa-item" data-indice="3">
+              <button class="etapa-gatilho" type="button" aria-pressed="false">
+                <span class="etapa-numero">04</span>
+                <span class="etapa-conteudo">
+                  <span class="etapa-titulo">Onde Termina • Chegada e Encerramento (Fim do cortejo)</span>
+                  <span class="etapa-texto">Término na Praça Waldemar Henrique, onde o cortejo se reencontra para a celebração final e o show de encerramento.</span>
+                </span>
+              </button>
             </li>
           </ol>
         </div>
 
         <div class="agenda-mapa">
-          <h3>Percurso do cortejo</h3>
-          <svg class="mapa-svg" viewBox="0 0 620 320" role="img" aria-labelledby="mapa-titulo mapa-descricao">
-            <title id="mapa-titulo">Mapa esquemático do percurso do cortejo</title>
-            <desc id="mapa-descricao">Roteiro ilustrativo com concentração, pontos de passagem e chegada.</desc>
-            <rect x="10" y="10" width="600" height="300" rx="18" fill="#e9edff"></rect>
-            <path d="M90 250 C160 230 170 130 260 150 S380 240 450 180 S520 70 550 70" fill="none"
-              stroke="#0017e2" stroke-width="10" stroke-linecap="round" stroke-dasharray="1 22"></path>
-            <circle cx="90" cy="250" r="16" fill="#fcec05" stroke="#0017e2" stroke-width="6"></circle>
-            <circle cx="260" cy="150" r="14" fill="#fcec05" stroke="#0017e2" stroke-width="6"></circle>
-            <circle cx="450" cy="180" r="14" fill="#fcec05" stroke="#0017e2" stroke-width="6"></circle>
-            <circle cx="550" cy="70" r="16" fill="#0017e2" stroke="#fcec05" stroke-width="6"></circle>
-            <text x="90" y="292" text-anchor="middle" fill="#0017e2" font-size="18" font-weight="700">Concentração</text>
-            <text x="260" y="124" text-anchor="middle" fill="#0017e2" font-size="17" font-weight="700">Passagem 1</text>
-            <text x="450" y="216" text-anchor="middle" fill="#0017e2" font-size="17" font-weight="700">Passagem 2</text>
-            <text x="550" y="42" text-anchor="middle" fill="#0017e2" font-size="18" font-weight="700">Chegada</text>
-          </svg>
-          <ul class="mapa-legenda">
-            <li>Concentração</li>
-            <li>Pontos de passagem</li>
-            <li>Chegada</li>
-          </ul>
+          <div class="agenda-mapa-cabecalho">
+            <h3>PERCURSO DO CORTEJO</h3>
+            <button class="mapa-alternar" id="alternar-mapa" type="button" aria-pressed="false">Ver Esquemático</button>
+          </div>
+          <div class="mapa-wrapper">
+            <svg class="mapa-svg" viewBox="0 0 600 320" role="img" aria-labelledby="mapa-titulo mapa-descricao">
+              <title id="mapa-titulo">Mapa do percurso do cortejo</title>
+              <desc id="mapa-descricao">Roteiro ilustrativo da Praça da República até a Praça Waldemar Henrique.</desc>
+              <g class="mapa-urbano-bg" aria-hidden="true">
+                <rect class="mapa-base" x="0" y="0" width="600" height="320" rx="14"></rect>
+                <path class="mapa-orla" d="M 0 38 Q 160 20, 320 46 T 600 32 L 600 0 L 0 0 Z"></path>
+                <rect class="mapa-praca" x="55" y="222" width="90" height="58" rx="10"></rect>
+                <rect class="mapa-praca" x="500" y="44" width="88" height="58" rx="10"></rect>
+                <g class="mapa-quarteiroes">
+                  <rect x="55" y="68" width="110" height="44" rx="6"></rect>
+                  <rect x="190" y="68" width="115" height="44" rx="6"></rect>
+                  <rect x="330" y="135" width="110" height="46" rx="6"></rect>
+                  <rect x="195" y="190" width="120" height="48" rx="6"></rect>
+                  <rect x="345" y="200" width="115" height="45" rx="6"></rect>
+                </g>
+                <g class="mapa-ruas">
+                  <line x1="30" y1="126" x2="570" y2="126"></line>
+                  <line x1="30" y1="258" x2="570" y2="258"></line>
+                  <line x1="178" y1="45" x2="178" y2="290"></line>
+                  <line x1="322" y1="50" x2="322" y2="290"></line>
+                  <line x1="468" y1="48" x2="468" y2="290"></line>
+                </g>
+                <g class="mapa-rotulos">
+                  <text x="100" y="262">Praça da República</text>
+                  <text x="30" y="120">Av. Presidente Vargas</text>
+                  <text x="332" y="192">Rua Municipalidade</text>
+                  <text x="544" y="122">Praça Waldemar Henrique</text>
+                </g>
+              </g>
+              <path class="rota-apoio" d="M90 250 C160 230 170 130 260 150 S380 240 450 180 S520 70 550 70"></path>
+              <path class="rota-linha" d="M90 250 C160 230 170 130 260 150 S380 240 450 180 S520 70 550 70"></path>
+              <g class="rota-setas" aria-hidden="true">
+                <polygon points="176,198 192,184 188,202"></polygon>
+                <polygon points="356,216 372,202 368,220"></polygon>
+                <polygon points="496,122 512,108 508,126"></polygon>
+              </g>
+              <g class="ponto-rota ponto-rota--inicio" data-indice="0" tabindex="0" role="button" aria-label="Início: Praça da República, 08h00">
+                <circle class="ponto-marcador" cx="90" cy="250" r="16"></circle>
+                <circle class="ponto-alvo" cx="90" cy="250" r="26"></circle>
+                <text class="ponto-rotulo" x="90" y="292">Início • 08h</text>
+              </g>
+              <g class="ponto-rota" data-indice="1" tabindex="0" role="button" aria-label="Passagem 1">
+                <circle class="ponto-marcador ponto-marcador--passagem" cx="260" cy="150" r="14"></circle>
+                <circle class="ponto-alvo" cx="260" cy="150" r="24"></circle>
+                <text class="ponto-rotulo" x="260" y="124">Passagem 1</text>
+              </g>
+              <g class="ponto-rota" data-indice="2" tabindex="0" role="button" aria-label="Passagem 2">
+                <circle class="ponto-marcador ponto-marcador--passagem" cx="450" cy="180" r="14"></circle>
+                <circle class="ponto-alvo" cx="450" cy="180" r="24"></circle>
+                <text class="ponto-rotulo" x="450" y="216">Passagem 2</text>
+              </g>
+              <g class="ponto-rota ponto-rota--termino" data-indice="3" tabindex="0" role="button" aria-label="Término: Praça Waldemar Henrique">
+                <circle class="ponto-marcador" cx="550" cy="70" r="16"></circle>
+                <circle class="ponto-alvo" cx="550" cy="70" r="26"></circle>
+                <text class="ponto-rotulo" x="550" y="42">Término</text>
+              </g>
+            </svg>
+          </div>
+          <div class="detalhe-ponto" id="detalhe-ponto" aria-live="polite">
+            <span class="detalhe-etiqueta" id="detalhe-etiqueta">Início</span>
+            <h4 id="detalhe-titulo">Onde Começa • Concentração (08h00 – 09h00)</h4>
+            <p id="detalhe-descricao">Início na Praça da República, onde brincantes, músicos, pernaltas e o boi se reúnem para aquecer, ajustar o chapéu de fitas e dar início à caminhada.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="som-movimento" class="secao som-movimento revelar">
-      <h2>Movimento</h2>
+      <h2>Álbum</h2>
 
       <div class="album-destaque">
         <figure class="album-capa">
-          <img src="./assets/img/Ceu-da-Camboinha.jpg"
+          <img src="./assets/Ceu-da-Camboinha.jpg"
             alt="Capa do álbum Céu da Camboinha, da banda Arraial do Pavulagem" loading="lazy">
         </figure>
 
         <div class="album-info">
-          <span class="album-tag">Álbum em destaque</span>
-          <h3>Céu da Camboinha</h3>
-          <p class="album-meta">Banda Arraial do Pavulagem · 2013</p>
-          <p>Vocais: <strong>Ronaldo Silva</strong> e <strong>Júnior Soares</strong>.</p>
-          <p>Integrantes da gravação:</p>
-          <ul class="album-integrantes">
+          <span class="album-tag">Música</span>
+          <h3>Batalhão da Estrela</h3>
+          <p class="album-meta">Banda Arraial do Pavulagem</p>
+          <p class="album-descricao">Músicos, pernaltas e dançarinos ensaiam juntos e abrem o cortejo. A estrela guia o grupo pelas ruas de Belém.</p>
+          <p class="album-vocais">Vocais: <strong>Ronaldo Silva</strong> e <strong>Júnior Soares</strong></p>
+          <p class="album-integrantes-titulo">Integrantes da gravação:</p>
+          <ul class="album-integrantes" role="list">
             <li><strong>Júnior Soares</strong> — voz e violão</li>
             <li><strong>Ronaldo Silva</strong> — voz</li>
             <li><strong>Rubens Stanislau</strong> — baixo</li>
@@ -379,91 +502,45 @@
             <li><strong>Rafael Barros</strong>, <strong>Edgar Chagas</strong> e <strong>Franklin Furtado</strong> —
               percussão</li>
           </ul>
-
-          <a class="spotify-btn" href="https://open.spotify.com/album/2UAgLbX859o8z8FlWHLJhn" target="_blank"
-            rel="noopener noreferrer" aria-label="Ouvir Céu da Camboinha no Spotify em nova aba">
+          <a class="spotify-btn" href="https://open.spotify.com/intl-pt/track/09QVcsIwLclsSpsqcjPk4w?si=a3117ad3919e485c"
+            target="_blank" rel="noopener noreferrer" aria-label="Ouvir Batalhão da Estrela no Spotify em nova aba">
             <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
               <path fill="currentColor"
                 d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm4.55 14.43a.78.78 0 0 1-1.08.26c-2.96-1.81-6.69-2.22-11.08-1.22a.78.78 0 1 1-.35-1.52c4.78-1.11 8.88-.64 12.19 1.4.37.22.49.7.32 1.08zm1.21-2.7a.98.98 0 0 1-1.35.32c-3.39-2.08-8.55-2.69-12.56-1.47a.98.98 0 1 1-.57-1.87c4.58-1.39 10.27-.71 14.16 1.64.46.29.6.89.32 1.38zm.1-2.81C14.16 8.63 7.9 8.43 4.34 9.5a1.17 1.17 0 1 1-.68-2.24c4.1-1.24 11.04-1.01 15.4 1.52a1.17 1.17 0 0 1-1.2 2.14z">
               </path>
             </svg>
-            <span>Ouvir o álbum no Spotify</span>
+            <span>Ouvir a música no Spotify</span>
           </a>
         </div>
       </div>
+
     </section>
 
-    <section id="galeria" class="secao galeria revelar">
-      <div class="bandeirinhas" aria-hidden="true">
-        <svg width="100%" height="26">
-          <defs>
-            <pattern id="estrelas-galeria" width="40" height="28" patternUnits="userSpaceOnUse">
-              <polygon fill="#0017e2"
-                points="10,5 12.12,11.09 18.56,11.22 13.42,15.11 15.29,21.28 10,17.6 4.71,21.28 6.58,15.11 1.44,11.22 7.88,11.09" />
-              <polygon fill="#f5c518"
-                points="30,5 32.12,11.09 38.56,11.22 33.42,15.11 35.29,21.28 30,17.6 24.71,21.28 26.58,15.11 21.44,11.22 27.88,11.09" />
-            </pattern>
-          </defs>
-          <rect width="100%" height="28" fill="url(#estrelas-galeria)" />
-        </svg>
-      </div>
+    <section id="video" class="secao video-secao revelar">
+      <div class="video-secao-inner">
+        <div class="video-cabecalho">
+          <span class="video-tag">Vídeo</span>
+          <h2>Vídeo do Arraial</h2>
+        </div>
 
-      <h2>Galeria de Registros</h2>
-      <p class="galeria-dica">Toque ou clique nas fotos para ampliar.</p>
+        <div class="video-moldura" data-video="VIDEO_ID" data-poster="./assets/Ceu-da-Camboinha.jpg">
+          <img class="video-capa" src="./assets/Ceu-da-Camboinha.jpg"
+            alt="Imagem de divulgação do Arraial do Pavulagem" loading="lazy">
+          <button class="video-play" type="button" aria-label="Vídeo em breve" disabled>
+            <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true" focusable="false">
+              <polygon points="8,5 19,12 8,19" fill="currentColor"></polygon>
+            </svg>
+            <span>Vídeo em breve</span>
+          </button>
+        </div>
 
-      <div class="galeria-carrossel">
-        <div class="galeria-trilha">
-          <figure class="galeria-item">
-            <button class="galeria-abrir" type="button" data-src="assets/img/Registro.webp"
-              data-legenda="Cortejo do Arraial" aria-label="Ampliar imagem: Cortejo do Arraial">
-              <img src="./assets/img/Registro.webp" alt="Cortejo do Arraial" loading="lazy">
-            </button>
-            <figcaption>Cortejo do Arraial</figcaption>
-          </figure>
-          <figure class="galeria-item">
-            <button class="galeria-abrir" type="button" data-src="assets/img/Registro.jpg"
-              data-legenda="Festa do Arraial" aria-label="Ampliar imagem: Festa do Arraial">
-              <img src="./assets/img/Registro.jpg" alt="Festa do Arraial" loading="lazy">
-            </button>
-            <figcaption>Festa do Arraial</figcaption>
-          </figure>
-          <figure class="galeria-item">
-            <button class="galeria-abrir" type="button" data-src="assets/img/Registro.png"
-              data-legenda="Boi do Arraial" aria-label="Ampliar imagem: Boi do Arraial">
-              <img src="./assets/img/Registro.png" alt="Boi do Arraial" loading="lazy">
-            </button>
-            <figcaption>Boi do Arraial</figcaption>
-          </figure>
-          <figure class="galeria-item">
-            <button class="galeria-abrir" type="button" data-src="assets/img/Banner.jpg"
-              data-legenda="Cortejo nas ruas de Belém" aria-label="Ampliar imagem: Cortejo nas ruas de Belém">
-              <img src="./assets/img/Banner.jpg" alt="Cortejo nas ruas de Belém" loading="lazy">
-            </button>
-            <figcaption>Cortejo nas ruas de Belém</figcaption>
-          </figure>
-          <figure class="galeria-item">
-            <button class="galeria-abrir" type="button"
-              data-src="assets/img/ARRAIAL-DO-PAVULAGEM-1_00806997_1_.jpg" data-legenda="Brincantes do Pavulagem"
-              aria-label="Ampliar imagem: Brincantes do Pavulagem">
-              <img src="./assets/img/ARRAIAL-DO-PAVULAGEM-1_00806997_1_.jpg" alt="Brincantes do Pavulagem"
-                loading="lazy">
-            </button>
-            <figcaption>Brincantes do Pavulagem</figcaption>
-          </figure>
+        <div class="video-info">
+          <p>O player será disponibilizado aqui assim que o vídeo estiver pronto.</p>
         </div>
       </div>
     </section>
-  </main>
 
-  <dialog class="lightbox" aria-label="Visualizar imagem">
-    <button class="lightbox-fechar" type="button" aria-label="Fechar visualização">&times;</button>
-    <button class="lightbox-seta lightbox-anterior" type="button" aria-label="Imagem anterior">&#8249;</button>
-    <figure class="lightbox-conteudo">
-      <img class="lightbox-img" src="" alt="">
-      <figcaption class="lightbox-legenda"></figcaption>
-    </figure>
-    <button class="lightbox-seta lightbox-proxima" type="button" aria-label="Próxima imagem">&#8250;</button>
-  </dialog>
+  </main>
 
   <footer class="rodape">
     <div class="rodape-conteudo">

@@ -1,7 +1,7 @@
 # Arraial do Pavulagem
 
 Site de apresentação do Arraial do Pavulagem, com informações sobre a história do
-grupo, o cortejo e uma galeria de registros.
+grupo, o cortejo, os saberes, os registros e um vídeo incorporado.
 
 ## Estrutura
 
@@ -13,15 +13,14 @@ O-projeto-Arraial-do-Pavulagem/
 ├── js/
 │   └── main.js
 ├── assets/
-│   └── img/
-│       ├── ARRAIAL-DO-PAVULAGEM-1_00806997_1_.jpg
-│       ├── Banner.jpg
-│       ├── Ceu-da-Camboinha.jpg
-│       ├── Historia.png
-│       ├── Logo.jpg
-│       ├── Registro.jpg
-│       ├── Registro.png
-│       └── Registro.webp
+│   ├── ARRAIAL-DO-PAVULAGEM-1_00806997_1_.jpg
+│   ├── Banner.jpg
+│   ├── Ceu-da-Camboinha.jpg
+│   ├── Historia.png
+│   ├── Logo.jpg
+│   ├── Registro.jpg
+│   ├── Registro.png
+│   └── Registro.webp
 └── .vscode/
     └── settings.json
 ```
@@ -37,9 +36,9 @@ A porta padrão está configurada para `5502` em `.vscode/settings.json`.
 ## Conteúdo em destaque
 
 - Álbum: `Céu da Camboinha` (2013), da Banda Arraial do Pavulagem.
-- Capa salva em `assets/img/Ceu-da-Camboinha.jpg`.
-- Vocais: Ronaldo Silva e Júnior Soares.
-- Link oficial: https://open.spotify.com/album/2UAgLbX859o8z8FlWHLJhn
+- Capa salva em `assets/Ceu-da-Camboinha.jpg`.
+- Vocais: Ronaldo Silva e Júnior Soares
+- Link oficial: https://open.spotify.com/intl-pt/album/1Ogy6rxoYhQTXXqZZ6eM74
 
 ## Pendências
 
