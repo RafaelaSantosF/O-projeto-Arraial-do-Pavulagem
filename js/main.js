@@ -171,7 +171,7 @@ const cardsSaberes = Array.from(document.querySelectorAll('.saberes-grade .saber
 const modalSaberes = document.querySelector('.saberes-modal');
 const contadorSaberes = document.querySelector('.saberes-contador');
 
-if (filtrosSaberes.length && cardsSaberes.length && modalSaberes) {
+if (cardsSaberes.length && modalSaberes) {
   const imgModal = modalSaberes.querySelector('.saberes-modal-img');
   const tagModal = modalSaberes.querySelector('.saberes-modal-tag');
   const tituloModal = modalSaberes.querySelector('#saberes-modal-titulo');

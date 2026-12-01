@@ -3,7 +3,8 @@
     --azul: #0017e2;
     --amarelo: #fcec05;
     --branco: #ffffff;
-    --texto: #1a1a1a;
+    --texto: #182033;
+    --texto-suave: #3f4a63;
     --fundo-claro: #f5f5fb;
     --fundo-historia: #f8fafc;
     --fundo-azul: #e9edff;
@@ -12,8 +13,9 @@
     --sombra-hover: 0 16px 32px rgba(0, 23, 226, 0.18);
     --gap-secao: 56px;
     --foco: #ffeb3b;
-    --fonte-titulo: 'Bungee', Impact, 'Arial Black', sans-serif;
-    --fonte-texto: 'Nunito', Arial, Helvetica, sans-serif;
+    --fonte-titulo: 'Shrikhand', cursive;
+    --fonte-texto: 'Plus Jakarta Sans', sans-serif;
+    --tracking-titulo: 0.5px;
 }
 
 * {
@@ -29,22 +31,44 @@ body {
     font-family: var(--fonte-texto);
     font-size: 1rem;
     font-weight: 400;
-    line-height: 1.6;
+    line-height: 1.7;
     color: var(--texto);
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
     overflow-x: hidden;
 }
 
-h1, h2, h3, h4 {
+h1, h2 {
     font-family: var(--fonte-titulo);
     font-weight: 400;
     line-height: 1.15;
+    letter-spacing: 0.5px;
+    text-transform: none;
     text-wrap: balance;
 }
 
-p {
+h3, h4 {
+    font-family: var(--fonte-texto);
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0;
+    text-wrap: balance;
+}
+
+p, li {
+    margin: 0 0 1em;
+    font-weight: 400;
+    line-height: 1.75;
     text-wrap: pretty;
+}
+
+p:last-child,
+li:last-child {
+    margin-bottom: 0;
+}
+
+a, button {
+    font-family: var(--fonte-texto);
 }
 
 img {
@@ -115,9 +139,13 @@ button:focus-visible,
 .marca-nome {
     margin: 0;
     color: var(--amarelo);
-    font-family: var(--fonte-titulo);
-    font-size: clamp(16px, 2.4vw, 22px);
+    font-family: 'Shrikhand', cursive;
+    font-size: clamp(1.1rem, 2.4vw, 1.65rem);
+    font-weight: 400;
+    line-height: 1.1;
     letter-spacing: 0.5px;
+    text-transform: none;
+    text-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
 }
 
 /* Logo */
@@ -192,6 +220,8 @@ button:focus-visible,
     color: var(--amarelo);
     text-decoration: none;
     font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.01em;
     padding-bottom: 4px;
 }
 
@@ -246,28 +276,37 @@ button:focus-visible,
 .banner-titulo {
     margin: 0;
     color: var(--amarelo);
-    font-family: var(--fonte-titulo);
-    font-size: clamp(1.8rem, 5vw, 3.4rem);
-    line-height: 1.08;
-    letter-spacing: 0.01em;
-    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+    font-family: 'Shrikhand', cursive;
+    font-size: clamp(2.2rem, 5.6vw, 4rem);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: 0.5px;
+    text-transform: none;
+    text-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+    display: inline-block;
+    transform: rotate(-1deg);
+    transform-origin: center;
 }
 
 .banner-subtitulo {
     margin: 0;
-    max-width: 520px;
-    color: var(--branco);
-    font-size: clamp(0.95rem, 2.2vw, 1.2rem);
-    line-height: 1.5;
+    max-width: 560px;
+    color: rgba(255, 255, 255, 0.96);
+    font-size: clamp(1rem, 2.1vw, 1.3rem);
+    font-weight: 600;
+    line-height: 1.65;
+    text-wrap: balance;
 }
 
 .btn {
     display: inline-block;
-    margin-top: 6px;
-    padding: 12px 26px;
+    margin-top: 10px;
+    padding: 13px 28px;
     background: var(--amarelo);
     color: var(--azul);
-    font-weight: 700;
+    font-size: 0.98rem;
+    font-weight: 800;
+    letter-spacing: 0.01em;
     text-decoration: none;
     border-radius: 999px;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
@@ -288,17 +327,20 @@ button:focus-visible,
 }
 
 .secao h2 {
-    margin-top: 0;
-    font-family: var(--fonte-titulo);
-    font-size: clamp(1.6rem, 3.4vw, 2.25rem);
-    line-height: 1.12;
-    letter-spacing: 0.01em;
+    margin: 0 0 0.75em;
+    font-family: 'Shrikhand', cursive;
+    font-size: clamp(1.9rem, 3.6vw, 2.75rem);
+    font-weight: 400;
+    line-height: 1.15;
+    letter-spacing: 0.5px;
+    text-transform: none;
     color: var(--azul);
 }
 
 .secao p {
-    font-size: clamp(1rem, 1.15vw, 1.075rem);
-    line-height: 1.7;
+    font-size: clamp(1rem, 1.1vw, 1.075rem);
+    line-height: 1.75;
+    color: var(--texto-suave);
 }
 
 /* Bandeirinhas */
@@ -393,11 +435,12 @@ button:focus-visible,
     background: var(--percurso-amarelo);
     box-shadow: 0 4px 0 var(--percurso-azul);
     color: var(--percurso-azul);
-    font-family: var(--fonte-titulo);
-    font-size: clamp(1.1rem, 2.5vw, 1.5rem);
-    letter-spacing: 0.4px;
+    font-family: 'Shrikhand', cursive;
+    font-size: clamp(1.2rem, 2.6vw, 1.7rem);
+    font-weight: 400;
+    letter-spacing: 0.5px;
     text-align: center;
-    text-transform: uppercase;
+    text-transform: none;
 }
 
 .percurso-subtitulo {
@@ -479,7 +522,8 @@ button:focus-visible,
 
 .percurso-passo-numero {
     margin-right: 2px;
-    font-family: var(--fonte-titulo);
+    font-family: var(--fonte-texto);
+    font-weight: 700;
 }
 
 .percurso-passo-ponto {
@@ -633,9 +677,10 @@ button:focus-visible,
 .painel-titulo {
     display: inline-block;
     color: var(--azul);
+    font-family: var(--fonte-texto);
     font-size: 0.8rem;
     font-weight: 700;
-    letter-spacing: 1px;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
@@ -684,9 +729,10 @@ button:focus-visible,
     border-radius: 999px;
     background: rgba(0, 23, 226, 0.1);
     color: var(--azul);
-    font-size: 0.85rem;
+    font-family: var(--fonte-texto);
+    font-size: 0.8rem;
     font-weight: 700;
-    letter-spacing: 0.6px;
+    letter-spacing: 0.06em;
     text-transform: uppercase;
 }
 
@@ -696,15 +742,16 @@ button:focus-visible,
 }
 
 .historia-texto p {
-    max-width: 560px;
+    max-width: 62ch;
     margin: 0;
-    color: #333b4a;
-    font-size: 1rem;
-    line-height: 1.7;
+    color: var(--texto-suave);
+    font-size: 1.02rem;
+    line-height: 1.8;
 }
 
 .historia-texto strong {
     color: var(--azul);
+    font-weight: 700;
 }
 
 .historia-img {
@@ -790,26 +837,28 @@ button:focus-visible,
     border-radius: 999px;
     background: var(--percurso-azul);
     color: var(--percurso-amarelo);
-    font-family: var(--fonte-titulo);
-    font-size: 0.82rem;
+    font-family: var(--fonte-texto);
+    font-size: 0.76rem;
+    font-weight: 700;
     line-height: 1;
-    letter-spacing: 0.4px;
+    letter-spacing: 0.04em;
     text-transform: uppercase;
 }
 
 .percurso-card h4 {
-    margin: 8px 0 4px;
+    margin: 10px 0 6px;
     color: var(--percurso-azul);
-    font-family: var(--fonte-titulo);
-    font-size: 0.9rem;
-    line-height: 1.3;
+    font-family: var(--fonte-texto);
+    font-size: 0.92rem;
+    font-weight: 700;
+    line-height: 1.35;
 }
 
 .percurso-card p {
     margin: 0 0 10px;
-    color: #26315a;
-    font-size: 0.78rem;
-    line-height: 1.45;
+    color: #34406a;
+    font-size: 0.8rem;
+    line-height: 1.55;
 }
 
 .percurso-card-acao {
@@ -856,10 +905,16 @@ button:focus-visible,
     max-width: 720px;
 }
 
+.saberes-cabecalho {
+    margin-inline: auto;
+    text-align: center;
+}
+
 .saberes-cabecalho p,
 .agenda-cabecalho p {
     margin-top: 0;
-    color: #333b4a;
+    color: #475569;
+    max-width: 62ch;
 }
 
 .saberes h2 {
@@ -867,13 +922,18 @@ button:focus-visible,
 }
 
 .saberes .saberes-cabecalho p {
-    color: rgba(255, 255, 255, 0.85);
+    margin-inline: auto;
+    color: rgba(255, 255, 255, 0.9);
+    text-align: center;
 }
 
 .saberes-titulo {
     display: flex;
+    flex-direction: column;
     align-items: center;
-    gap: 16px;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
 }
 
 .saberes-icone {
@@ -971,13 +1031,14 @@ button:focus-visible,
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: transform 0.45s ease;
+    filter: brightness(1.05) saturate(1.14) contrast(1.03);
+    transition: transform 0.45s ease, filter 0.35s ease;
 }
 
 .saberes-cartao-gradiente {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.55) 18%, rgba(0, 0, 0, 0) 30%);
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.42) 20%, rgba(0, 0, 0, 0) 38%);
 }
 
 .saberes-cartao-info {
@@ -991,9 +1052,10 @@ button:focus-visible,
 }
 
 .saberes-cartao-titulo {
-    font-family: var(--fonte-titulo);
+    font-family: var(--fonte-texto);
     font-size: clamp(0.95rem, 1.5vw, 1.25rem);
-    line-height: 1.2;
+    font-weight: 700;
+    line-height: 1.25;
 }
 
 .saberes-cartao-acao {
@@ -1021,6 +1083,7 @@ button:focus-visible,
 .saberes-cartao:hover .saberes-cartao-foto,
 .saberes-cartao:focus-visible .saberes-cartao-foto {
     transform: scale(1.06);
+    filter: brightness(1.1) saturate(1.2) contrast(1.04);
 }
 
 .saberes-cartao:hover,
@@ -1069,6 +1132,7 @@ button:focus-visible,
     height: min(56vh, 440px);
     border-radius: 12px;
     object-fit: cover;
+    filter: brightness(1.05) saturate(1.14) contrast(1.03);
 }
 
 .saberes-modal-texto {
@@ -1082,6 +1146,7 @@ button:focus-visible,
     border-radius: 999px;
     background: var(--amarelo);
     color: var(--azul);
+    font-family: var(--fonte-texto);
     font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.04em;
@@ -1094,15 +1159,18 @@ button:focus-visible,
 
 .saberes-modal-texto h3 {
     margin: 0 0 14px;
-    font-family: var(--fonte-titulo);
-    font-size: clamp(1.2rem, 2.6vw, 1.8rem);
-    line-height: 1.2;
+    font-family: var(--fonte-texto);
+    font-size: clamp(1.35rem, 2.6vw, 1.9rem);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0;
 }
 
 .saberes-modal-descricao {
     margin: 0;
-    color: #333b4a;
-    line-height: 1.6;
+    color: #3f4a63;
+    font-size: 1rem;
+    line-height: 1.75;
 }
 
 .saberes-modal-fechar,
@@ -1168,7 +1236,8 @@ button:focus-visible,
 
 .agenda .agenda-cabecalho h2 {
     color: var(--agenda-azul);
-    text-transform: uppercase;
+    text-transform: none;
+    letter-spacing: 0.5px;
 }
 
 .agenda .agenda-cabecalho p {
@@ -1200,23 +1269,26 @@ button:focus-visible,
 
 .agenda-resumo-etiqueta {
     color: var(--agenda-azul);
+    font-family: var(--fonte-texto);
     font-size: 0.72rem;
-    font-weight: 800;
-    letter-spacing: 0.6px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
 .agenda-resumo-item strong {
     color: #0f172a;
-    font-family: var(--fonte-titulo);
+    font-family: var(--fonte-texto);
     font-size: 0.98rem;
-    line-height: 1.3;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0;
 }
 
 .agenda-resumo-valor {
     color: #475569;
-    font-size: 0.82rem;
-    line-height: 1.4;
+    font-size: 0.84rem;
+    line-height: 1.55;
 }
 
 .agenda-grid {
@@ -1239,9 +1311,11 @@ button:focus-visible,
 .agenda-mapa h3 {
     margin: 0;
     color: var(--agenda-azul);
-    font-family: var(--fonte-titulo);
+    font-family: var(--fonte-texto);
     font-size: 1.05rem;
-    letter-spacing: 0.4px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: 0;
 }
 
 .agenda-mapa-cabecalho {
@@ -1326,8 +1400,9 @@ button:focus-visible,
     border-radius: 50%;
     background: var(--agenda-azul);
     color: var(--agenda-amarelo);
-    font-family: var(--fonte-titulo);
+    font-family: var(--fonte-texto);
     font-size: 0.85rem;
+    font-weight: 700;
 }
 
 .etapa-item.ativo .etapa-numero {
@@ -1493,25 +1568,28 @@ button:focus-visible,
     border-radius: 999px;
     background: var(--agenda-azul);
     color: var(--agenda-amarelo);
+    font-family: var(--fonte-texto);
     font-size: 0.7rem;
-    font-weight: 800;
-    letter-spacing: 0.5px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
     text-transform: uppercase;
 }
 
 .detalhe-ponto h4 {
     margin: 0;
     color: var(--agenda-azul);
-    font-family: var(--fonte-titulo);
-    font-size: 0.98rem;
-    line-height: 1.35;
+    font-family: var(--fonte-texto);
+    font-size: 1rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 0;
 }
 
 .detalhe-ponto p {
     margin: 0;
-    color: #334155;
-    font-size: 0.9rem;
-    line-height: 1.55;
+    color: #475569;
+    font-size: 0.92rem;
+    line-height: 1.65;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1574,28 +1652,33 @@ button:focus-visible,
     border-radius: 999px;
     background: var(--album-amarelo);
     color: var(--album-azul);
+    font-family: var(--fonte-texto);
     font-size: 0.82rem;
     font-weight: 700;
 }
 
 .album-info h3 {
-    margin: 0 0 6px;
+    margin: 0 0 8px;
     color: var(--album-azul);
-    font-family: var(--fonte-titulo);
-    font-size: 1.5rem;
-    line-height: 1.25;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
+    font-family: var(--fonte-texto);
+    font-size: clamp(1.35rem, 2.5vw, 1.7rem);
+    font-weight: 700;
+    line-height: 1.3;
+    letter-spacing: 0;
+    text-transform: none;
 }
 
 .album-meta {
-    margin: 0 0 14px;
-    color: var(--album-texto);
-    font-weight: 700;
+    margin: 0 0 16px;
+    color: #3343b8;
+    font-size: 0.95rem;
+    font-weight: 800;
+    letter-spacing: 0.01em;
 }
 
 .album-info > p {
-    color: var(--album-texto);
+    color: #2f3ea8;
+    line-height: 1.75;
 }
 
 .album-vocais,
@@ -1748,18 +1831,22 @@ button:focus-visible,
     border-radius: 999px;
     background: var(--amarelo);
     color: var(--azul);
+    font-family: var(--fonte-texto);
     font-size: 0.82rem;
     font-weight: 700;
 }
 
 .video-cabecalho h2 {
-    margin: 0;
+    margin: 0 0 12px;
     color: var(--branco);
 }
 
 .video-info p {
     margin: 0;
-    color: rgba(255, 255, 255, 0.95);
+    max-width: 60ch;
+    color: rgba(255, 255, 255, 0.93);
+    font-size: 1.02rem;
+    line-height: 1.75;
 }
 
 /* Rodapé */
@@ -1783,7 +1870,11 @@ button:focus-visible,
 
 .rodape p {
     margin: 0;
-    color: var(--amarelo);
+    color: rgba(252, 236, 5, 0.95);
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.6;
+    letter-spacing: 0.01em;
 }
 
 .rodape-redes {
@@ -1888,7 +1979,7 @@ button:focus-visible,
     }
 
     .marca-nome {
-        font-size: 17px;
+        font-size: 1.05rem;
     }
 
     .menu-links {
@@ -1922,6 +2013,11 @@ button:focus-visible,
     .logo {
         width: 60px;
         height: 60px;
+    }
+
+    .marca-nome {
+        font-size: 0.98rem;
+        letter-spacing: 0.02em;
     }
 
     .js .menu-toggle {

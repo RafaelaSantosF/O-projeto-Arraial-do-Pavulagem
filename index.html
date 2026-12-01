@@ -21,9 +21,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Bungee&family=Nunito:wght@400;600;700&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Shrikhand&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -50,9 +48,10 @@
       <div class="menu-links" id="menu-links">
         <a href="#home">Início</a>
         <a href="#historia">História</a>
-        <a href="#saberes">Saberes</a>
+        <a href="#saberes">Registro</a>
         <a href="#agenda">Agenda</a>
         <a href="#som-movimento">Álbum</a>
+        <a href="#video">Vídeo</a>
       </div>
     </nav>
   </header>
@@ -86,7 +85,7 @@
 
           <figure class="historia-imagem">
             <img class="historia-img" src="./assets/Historia.png"
-              alt="Brincantes e instrumentos do Arraial do Pavulagem durante um cortejo" loading="lazy">
+              alt="Brincantes e instrumentos do Arraial do Pavulagem durante um cortejo" loading="lazy">  
           </figure>
         </div>
       </div>
@@ -214,56 +213,19 @@
             </svg>
             <h2>Fotografia e registro</h2>
           </div>
-          <p>Fotografias e memórias do cortejo em seis registros.</p>
+          <p>Fotografias e memórias do cortejo em sete registros.</p>
         </div>
 
-        <div class="saberes-filtros" role="group" aria-label="Exibir registros">
-          <button class="saberes-filtro" type="button" data-filtro="todos" aria-pressed="true">Registro</button>
+        <div class="saberes-filtros" role="group" aria-label="Filtrar registros">
+          <button class="saberes-filtro" type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+          <button class="saberes-filtro" type="button" data-filtro="essenciais" aria-pressed="false">Essenciais</button>
+          <button class="saberes-filtro" type="button" data-filtro="ritmos" aria-pressed="false">Ritmos</button>
+          <button class="saberes-filtro" type="button" data-filtro="gestos" aria-pressed="false">Gestos</button>
         </div>
 
-        <p class="saberes-contador" aria-live="polite">6 registros</p>
+        <p class="saberes-contador" aria-live="polite">7 registros</p>
 
         <div class="saberes-grade">
-          <article class="saberes-card" data-categoria="essenciais" data-tag=""
-            data-titulo="Batalhão da Estrela" data-imagem="./assets/Banner.jpg"
-            data-descricao="Músicos, pernaltas e dançarinos ensaiam juntos e abrem o cortejo. A estrela guia o grupo pelas ruas de Belém.">
-            <button class="saberes-cartao" type="button" aria-label="Ver história: Batalhão da Estrela">
-              <img class="saberes-cartao-foto" src="./assets/Banner.jpg" alt="" loading="lazy">
-              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
-              <span class="saberes-cartao-info">
-                <span class="saberes-cartao-titulo">Batalhão da Estrela</span>
-                <span class="saberes-cartao-acao">Ver história &rarr;</span>
-              </span>
-            </button>
-          </article>
-
-          <article class="saberes-card" data-categoria="essenciais" data-tag=""
-            data-titulo="Boi Pavulagem" data-imagem="./assets/Registro.png"
-            data-descricao="O boi-bumbá leva a estrela na testa e conduz a multidão. É o símbolo maior do Bumba Meu Boi amazônico.">
-            <button class="saberes-cartao" type="button" aria-label="Ver história: Boi Pavulagem">
-              <img class="saberes-cartao-foto" src="./assets/Registro.png" alt="" loading="lazy">
-              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
-              <span class="saberes-cartao-info">
-                <span class="saberes-cartao-titulo">Boi Pavulagem</span>
-                <span class="saberes-cartao-acao">Ver história &rarr;</span>
-              </span>
-            </button>
-          </article>
-
-          <article class="saberes-card" data-categoria="ritmos" data-tag=""
-            data-titulo="Batuque e canto" data-imagem="./assets/ARRAIAL-DO-PAVULAGEM-1_00806997_1_.jpg"
-            data-descricao="O batuque e o canto coletivo dão o ritmo da caminhada. A percussão é o coração do cortejo.">
-            <button class="saberes-cartao" type="button" aria-label="Ver história: Batuque e canto">
-              <img class="saberes-cartao-foto" src="./assets/ARRAIAL-DO-PAVULAGEM-1_00806997_1_.jpg" alt=""
-                loading="lazy">
-              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
-              <span class="saberes-cartao-info">
-                <span class="saberes-cartao-titulo">Batuque e canto</span>
-                <span class="saberes-cartao-acao">Ver história &rarr;</span>
-              </span>
-            </button>
-          </article>
-
           <article class="saberes-card" data-categoria="ritmos" data-tag=""
             data-titulo="Carimbó e retumbão" data-imagem="./assets/Registro.webp"
             data-descricao="Carimbó, retumbão e toada de boi embalam o desfile. São ritmos da cultura popular amazônica presentes no cortejo.">
@@ -290,14 +252,66 @@
             </button>
           </article>
 
-          <article class="saberes-card" data-categoria="gestos" data-tag=""
-            data-titulo="Saberes compartilhados" data-imagem="./assets/Historia.png"
-            data-descricao="Nos ensaios, ritmos, passos e versos passam de boca em boca. Cada geração guarda e reinventa esse repertório.">
-            <button class="saberes-cartao" type="button" aria-label="Ver história: Saberes compartilhados">
-              <img class="saberes-cartao-foto" src="./assets/Historia.png" alt="" loading="lazy">
+          <article class="saberes-card" data-categoria="essenciais" data-tag=""
+            data-titulo="Cores do Cortejo" data-imagem="./assets/img/registro-07.jpeg"
+            data-descricao="Fitas, adereços e cores tomam as ruas e anunciam a chegada do Pavulagem.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Cores do Cortejo">
+              <img class="saberes-cartao-foto" src="./assets/img/registro-07.jpeg" alt="" loading="lazy">
               <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
               <span class="saberes-cartao-info">
-                <span class="saberes-cartao-titulo">Saberes compartilhados</span>
+                <span class="saberes-cartao-titulo">Cores do Cortejo</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="essenciais" data-tag=""
+            data-titulo="Encontro nas Ruas" data-imagem="./assets/img/registro-08.jpeg"
+            data-descricao="Brincantes e público se misturam em uma grande celebração popular pelas ruas de Belém.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Encontro nas Ruas">
+              <img class="saberes-cartao-foto" src="./assets/img/registro-08.jpeg" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Encontro nas Ruas</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="ritmos" data-tag=""
+            data-titulo="Ritmo na Multidão" data-imagem="./assets/img/registro-09.jpeg"
+            data-descricao="A percussão pulsa e conduz os passos de quem acompanha o cortejo com alegria.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Ritmo na Multidão">
+              <img class="saberes-cartao-foto" src="./assets/img/registro-09.jpeg" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Ritmo na Multidão</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="ritmos" data-tag=""
+            data-titulo="A Festa Continua" data-imagem="./assets/img/registro-10.jpeg"
+            data-descricao="Sorrisos, dança e energia coletiva mantêm vivo o espírito festivo do Arraial.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: A Festa Continua">
+              <img class="saberes-cartao-foto" src="./assets/img/registro-10.jpeg" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">A Festa Continua</span>
+                <span class="saberes-cartao-acao">Ver história &rarr;</span>
+              </span>
+            </button>
+          </article>
+
+          <article class="saberes-card" data-categoria="gestos" data-tag=""
+            data-titulo="Memória do Arraial" data-imagem="./assets/Registro.jpeg"
+            data-descricao="Um registro que guarda a beleza e a emoção do cortejo pelas ruas de Belém.">
+            <button class="saberes-cartao" type="button" aria-label="Ver história: Memória do Arraial">
+              <img class="saberes-cartao-foto" src="./assets/Registro.jpeg" alt="" loading="lazy">
+              <span class="saberes-cartao-gradiente" aria-hidden="true"></span>
+              <span class="saberes-cartao-info">
+                <span class="saberes-cartao-titulo">Memória do Arraial</span>
                 <span class="saberes-cartao-acao">Ver história &rarr;</span>
               </span>
             </button>
@@ -335,7 +349,7 @@
 
     <section id="agenda" class="secao agenda revelar">
       <div class="agenda-cabecalho">
-        <h2>AGENDA DO ARRAIAL</h2>
+        <h2>Agenda do Arraial</h2>
         <p>Roteiro ilustrativo das etapas do dia. A programação oficial será divulgada aqui.</p>
       </div>
 
@@ -364,7 +378,7 @@
 
       <div class="agenda-grid">
         <div class="agenda-lista">
-          <h3>PROGRAMAÇÃO DO DIA</h3>
+          <h3>Programação do dia</h3>
           <ol class="agenda-etapas" role="list">
             <li class="etapa-item" data-indice="0">
               <button class="etapa-gatilho" type="button" aria-pressed="false">
@@ -407,7 +421,7 @@
 
         <div class="agenda-mapa">
           <div class="agenda-mapa-cabecalho">
-            <h3>PERCURSO DO CORTEJO</h3>
+            <h3>Percurso do cortejo</h3>
             <button class="mapa-alternar" id="alternar-mapa" type="button" aria-pressed="false">Ver Esquemático</button>
           </div>
           <div class="mapa-wrapper">
@@ -483,8 +497,8 @@
 
       <div class="album-destaque">
         <figure class="album-capa">
-          <img src="./assets/Ceu-da-Camboinha.jpg"
-            alt="Capa do álbum Céu da Camboinha, da banda Arraial do Pavulagem" loading="lazy">
+          <img src="./assets/Album.jpg"
+            alt="Capa do álbum Batalhão da Estrela, da banda Arraial do Pavulagem" loading="lazy">
         </figure>
 
         <div class="album-info">
