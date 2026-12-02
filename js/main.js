@@ -166,19 +166,19 @@ if (videoMoldura) {
   }
 }
 
-const filtrosSaberes = Array.from(document.querySelectorAll('.saberes-filtro'));
-const cardsSaberes = Array.from(document.querySelectorAll('.saberes-grade .saberes-card'));
-const modalSaberes = document.querySelector('.saberes-modal');
-const contadorSaberes = document.querySelector('.saberes-contador');
+const filtrosRegistro = Array.from(document.querySelectorAll('.registro-filtro'));
+const cardsRegistro = Array.from(document.querySelectorAll('.registro-grade .registro-card'));
+const modalRegistro = document.querySelector('.registro-modal');
+const contadorRegistro = document.querySelector('.registro-contador');
 
-if (cardsSaberes.length && modalSaberes) {
-  const imgModal = modalSaberes.querySelector('.saberes-modal-img');
-  const tagModal = modalSaberes.querySelector('.saberes-modal-tag');
-  const tituloModal = modalSaberes.querySelector('#saberes-modal-titulo');
-  const descricaoModal = modalSaberes.querySelector('.saberes-modal-descricao');
-  const fecharModal = modalSaberes.querySelector('.saberes-modal-fechar');
-  const anteriorModal = modalSaberes.querySelector('.saberes-modal-anterior');
-  const proximoModal = modalSaberes.querySelector('.saberes-modal-proxima');
+if (cardsRegistro.length && modalRegistro) {
+  const imgModal = modalRegistro.querySelector('.registro-modal-img');
+  const tagModal = modalRegistro.querySelector('.registro-modal-tag');
+  const tituloModal = modalRegistro.querySelector('#registro-modal-titulo');
+  const descricaoModal = modalRegistro.querySelector('.registro-modal-descricao');
+  const fecharModal = modalRegistro.querySelector('.registro-modal-fechar');
+  const anteriorModal = modalRegistro.querySelector('.registro-modal-anterior');
+  const proximoModal = modalRegistro.querySelector('.registro-modal-proxima');
 
   if (imgModal && tagModal && tituloModal && descricaoModal) {
     const semMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -188,28 +188,28 @@ if (cardsSaberes.length && modalSaberes) {
     let timerFiltro;
 
     const cardsVisiveis = () =>
-      cardsSaberes.filter(
+      cardsRegistro.filter(
         (card) => filtroAtual === 'todos' || card.dataset.categoria === filtroAtual
       );
 
     const atualizarContador = () => {
-      if (!contadorSaberes) {
+      if (!contadorRegistro) {
         return;
       }
 
       const total = cardsVisiveis().length;
-      contadorSaberes.textContent = `${total} ${total === 1 ? 'registro' : 'registros'}`;
+      contadorRegistro.textContent = `${total} ${total === 1 ? 'registro' : 'registros'}`;
     };
 
     const aplicarFiltro = (filtro) => {
       filtroAtual = filtro;
 
-      filtrosSaberes.forEach((botao) => {
+      filtrosRegistro.forEach((botao) => {
         botao.setAttribute('aria-pressed', String(botao.dataset.filtro === filtro));
       });
 
       window.clearTimeout(timerFiltro);
-      cardsSaberes.forEach((card) => {
+      cardsRegistro.forEach((card) => {
         const visivel = filtroAtual === 'todos' || card.dataset.categoria === filtroAtual;
 
         card.toggleAttribute('inert', !visivel);
@@ -225,7 +225,7 @@ if (cardsSaberes.length && modalSaberes) {
       atualizarContador();
 
       const finalizar = () => {
-        cardsSaberes.forEach((card) => {
+        cardsRegistro.forEach((card) => {
           const visivel = filtroAtual === 'todos' || card.dataset.categoria === filtroAtual;
 
           card.classList.toggle('oculto', !visivel);
@@ -261,18 +261,18 @@ if (cardsSaberes.length && modalSaberes) {
       cartaoOrigem = origem || null;
       atualizarModal(visiveis[indiceAtual]);
 
-      if (typeof modalSaberes.showModal === 'function') {
-        modalSaberes.showModal();
+      if (typeof modalRegistro.showModal === 'function') {
+        modalRegistro.showModal();
       } else {
-        modalSaberes.setAttribute('open', '');
+        modalRegistro.setAttribute('open', '');
       }
     };
 
     const fecharModalDialog = () => {
-      if (typeof modalSaberes.close === 'function') {
-        modalSaberes.close();
+      if (typeof modalRegistro.close === 'function') {
+        modalRegistro.close();
       } else {
-        modalSaberes.removeAttribute('open');
+        modalRegistro.removeAttribute('open');
 
         if (cartaoOrigem) {
           cartaoOrigem.focus({ preventScroll: true });
@@ -292,15 +292,15 @@ if (cardsSaberes.length && modalSaberes) {
       atualizarModal(visiveis[indiceAtual]);
     };
 
-    cardsSaberes.forEach((card) => {
-      const botao = card.querySelector('.saberes-cartao');
+    cardsRegistro.forEach((card) => {
+      const botao = card.querySelector('.registro-cartao');
 
       if (botao) {
         botao.addEventListener('click', () => abrirModal(card, botao));
       }
     });
 
-    filtrosSaberes.forEach((botao) => {
+    filtrosRegistro.forEach((botao) => {
       botao.addEventListener('click', () => aplicarFiltro(botao.dataset.filtro));
     });
 
@@ -316,13 +316,13 @@ if (cardsSaberes.length && modalSaberes) {
       proximoModal.addEventListener('click', () => navegarModal(1));
     }
 
-    modalSaberes.addEventListener('click', (event) => {
-      if (event.target === modalSaberes) {
+    modalRegistro.addEventListener('click', (event) => {
+      if (event.target === modalRegistro) {
         fecharModalDialog();
       }
     });
 
-    modalSaberes.addEventListener('keydown', (event) => {
+    modalRegistro.addEventListener('keydown', (event) => {
       if (event.key === 'ArrowLeft') {
         event.preventDefault();
         navegarModal(-1);
@@ -332,7 +332,7 @@ if (cardsSaberes.length && modalSaberes) {
       }
     });
 
-    modalSaberes.addEventListener('close', () => {
+    modalRegistro.addEventListener('close', () => {
       if (cartaoOrigem) {
         cartaoOrigem.focus({ preventScroll: true });
         cartaoOrigem = null;

@@ -355,12 +355,12 @@ button:focus-visible,
     height: 28px;
 }
 
-.saberes .bandeirinhas {
+.registro .bandeirinhas {
     margin-top: calc(-1 * var(--gap-secao));
     margin-bottom: 24px;
 }
 
-.saberes .bandeirinhas-rodape {
+.registro .bandeirinhas-rodape {
     margin-top: 24px;
     margin-bottom: calc(-1 * var(--gap-secao));
 }
@@ -885,8 +885,8 @@ button:focus-visible,
     margin-left: 4px;
 }
 
-/* Saberes */
-.saberes {
+/* Registro */
+.registro {
     --azul: #0d47a1;
     --amarelo: #ffeb3b;
     max-width: none;
@@ -895,62 +895,68 @@ button:focus-visible,
     color: var(--branco);
 }
 
-.saberes-inner {
+.registro-inner {
     max-width: 1600px;
     margin: 0 auto;
 }
 
-.saberes-cabecalho,
+.registro-cabecalho,
 .agenda-cabecalho {
     max-width: 720px;
 }
 
-.saberes-cabecalho {
+.registro-cabecalho {
     margin-inline: auto;
     text-align: center;
 }
 
-.saberes-cabecalho p,
+.registro-cabecalho p,
 .agenda-cabecalho p {
     margin-top: 0;
     color: #475569;
     max-width: 62ch;
 }
 
-.saberes h2 {
+.registro h2 {
     color: var(--branco);
 }
 
-.saberes .saberes-cabecalho p {
+.registro .registro-cabecalho p {
+    margin-top: 0.75em;
     margin-inline: auto;
     color: rgba(255, 255, 255, 0.9);
     text-align: center;
 }
 
-.saberes-titulo {
+.registro-titulo {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 12px;
+    gap: 14px;
     text-align: center;
 }
 
-.saberes-icone {
+.registro-titulo h2 {
+    margin: 0;
+}
+
+.registro-icone {
     flex: 0 0 auto;
     width: 56px;
     height: 56px;
     filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.28));
 }
 
-.saberes-filtros {
+.registro-filtros {
     display: flex;
     flex-wrap: wrap;
     gap: 10px;
     margin-top: 28px;
 }
 
-.saberes-filtro {
+.registro-filtro {
     padding: 9px 18px;
     border: 2px solid var(--azul);
     border-radius: 999px;
@@ -962,32 +968,32 @@ button:focus-visible,
     transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
 }
 
-.saberes-filtro:hover,
-.saberes-filtro[aria-pressed="true"] {
+.registro-filtro:hover,
+.registro-filtro[aria-pressed="true"] {
     border-color: var(--amarelo);
     background: var(--amarelo);
 }
 
-.saberes-filtro:focus-visible {
+.registro-filtro:focus-visible {
     outline: 3px solid var(--foco);
     outline-offset: 3px;
     box-shadow: 0 0 0 5px rgba(0, 23, 226, 0.65);
 }
 
-.saberes-contador {
+.registro-contador {
     margin: 16px 0 0;
     color: rgba(255, 255, 255, 0.92);
     font-size: 0.88rem;
 }
 
-.saberes-grade {
+.registro-grade {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
     margin-top: 12px;
 }
 
-.saberes-card {
+.registro-card {
     position: relative;
     min-height: 320px;
     border-radius: 16px;
@@ -999,16 +1005,16 @@ button:focus-visible,
     transition: opacity 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
 }
 
-.saberes-card.oculto {
+.registro-card.oculto {
     display: none;
 }
 
-.saberes-card.saindo {
+.registro-card.saindo {
     opacity: 0;
     transform: scale(0.97);
 }
 
-.saberes-cartao {
+.registro-cartao {
     position: relative;
     display: block;
     width: 100%;
@@ -1025,7 +1031,7 @@ button:focus-visible,
     cursor: pointer;
 }
 
-.saberes-cartao-foto {
+.registro-cartao-foto {
     position: absolute;
     inset: 0;
     width: 100%;
@@ -1035,13 +1041,13 @@ button:focus-visible,
     transition: transform 0.45s ease, filter 0.35s ease;
 }
 
-.saberes-cartao-gradiente {
+.registro-cartao-gradiente {
     position: absolute;
     inset: 0;
     background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.42) 20%, rgba(0, 0, 0, 0) 38%);
 }
 
-.saberes-cartao-info {
+.registro-cartao-info {
     position: absolute;
     right: 18px;
     bottom: 18px;
@@ -1051,14 +1057,14 @@ button:focus-visible,
     gap: 8px;
 }
 
-.saberes-cartao-titulo {
+.registro-cartao-titulo {
     font-family: var(--fonte-texto);
     font-size: clamp(0.95rem, 1.5vw, 1.25rem);
     font-weight: 700;
     line-height: 1.25;
 }
 
-.saberes-cartao-acao {
+.registro-cartao-acao {
     color: var(--amarelo);
     font-size: 0.85rem;
     font-weight: 700;
@@ -1067,38 +1073,38 @@ button:focus-visible,
     transition: opacity 0.2s ease, transform 0.2s ease;
 }
 
-.saberes-cartao:hover .saberes-cartao-acao,
-.saberes-cartao:focus-visible .saberes-cartao-acao {
+.registro-cartao:hover .registro-cartao-acao,
+.registro-cartao:focus-visible .registro-cartao-acao {
     opacity: 1;
     transform: translateY(0);
 }
 
 @media (hover: none) {
-    .saberes-cartao-acao {
+    .registro-cartao-acao {
         opacity: 1;
         transform: none;
     }
 }
 
-.saberes-cartao:hover .saberes-cartao-foto,
-.saberes-cartao:focus-visible .saberes-cartao-foto {
+.registro-cartao:hover .registro-cartao-foto,
+.registro-cartao:focus-visible .registro-cartao-foto {
     transform: scale(1.06);
     filter: brightness(1.1) saturate(1.2) contrast(1.04);
 }
 
-.saberes-cartao:hover,
-.saberes-cartao:focus-visible {
+.registro-cartao:hover,
+.registro-cartao:focus-visible {
     border-color: var(--amarelo);
 }
 
-.saberes-cartao:focus-visible {
+.registro-cartao:focus-visible {
     outline: 3px solid var(--foco);
     outline-offset: 2px;
     box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.55);
 }
 
 /* Modal de detalhes */
-.saberes-modal {
+.registro-modal {
     width: min(900px, 92vw);
     max-width: 92vw;
     max-height: 88vh;
@@ -1111,22 +1117,22 @@ button:focus-visible,
     color: var(--azul);
 }
 
-.saberes-modal[open] {
+.registro-modal[open] {
     display: block;
 }
 
-.saberes-modal::backdrop {
+.registro-modal::backdrop {
     background: rgba(0, 0, 0, 0.82);
 }
 
-.saberes-modal-corpo {
+.registro-modal-corpo {
     display: grid;
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
     gap: 24px;
     align-items: center;
 }
 
-.saberes-modal-img {
+.registro-modal-img {
     display: block;
     width: 100%;
     height: min(56vh, 440px);
@@ -1135,11 +1141,11 @@ button:focus-visible,
     filter: brightness(1.05) saturate(1.14) contrast(1.03);
 }
 
-.saberes-modal-texto {
+.registro-modal-texto {
     padding-bottom: 52px;
 }
 
-.saberes-modal-tag {
+.registro-modal-tag {
     display: inline-block;
     margin-bottom: 12px;
     padding: 5px 12px;
@@ -1153,11 +1159,11 @@ button:focus-visible,
     text-transform: uppercase;
 }
 
-.saberes-modal-tag:empty {
+.registro-modal-tag:empty {
     display: none;
 }
 
-.saberes-modal-texto h3 {
+.registro-modal-texto h3 {
     margin: 0 0 14px;
     font-family: var(--fonte-texto);
     font-size: clamp(1.35rem, 2.6vw, 1.9rem);
@@ -1166,15 +1172,15 @@ button:focus-visible,
     letter-spacing: 0;
 }
 
-.saberes-modal-descricao {
+.registro-modal-descricao {
     margin: 0;
     color: #3f4a63;
     font-size: 1rem;
     line-height: 1.75;
 }
 
-.saberes-modal-fechar,
-.saberes-modal-seta {
+.registro-modal-fechar,
+.registro-modal-seta {
     position: absolute;
     display: flex;
     align-items: center;
@@ -1192,33 +1198,33 @@ button:focus-visible,
     transition: background 0.2s ease, color 0.2s ease;
 }
 
-.saberes-modal-fechar:hover,
-.saberes-modal-seta:hover {
+.registro-modal-fechar:hover,
+.registro-modal-seta:hover {
     background: var(--amarelo);
     color: var(--azul);
 }
 
-.saberes-modal-fechar:focus-visible,
-.saberes-modal-seta:focus-visible {
+.registro-modal-fechar:focus-visible,
+.registro-modal-seta:focus-visible {
     outline: 3px solid var(--foco);
     outline-offset: 3px;
     box-shadow: 0 0 0 5px rgba(0, 0, 0, 0.55);
 }
 
-.saberes-modal-fechar {
+.registro-modal-fechar {
     top: 14px;
     right: 14px;
 }
 
-.saberes-modal-seta {
+.registro-modal-seta {
     bottom: 18px;
 }
 
-.saberes-modal-anterior {
+.registro-modal-anterior {
     right: 80px;
 }
 
-.saberes-modal-proxima {
+.registro-modal-proxima {
     right: 24px;
 }
 
@@ -1849,6 +1855,32 @@ button:focus-visible,
     line-height: 1.75;
 }
 
+.video-curto {
+    margin-top: 36px;
+    text-align: center;
+}
+
+.video-curto-titulo {
+    margin: 0 0 14px;
+    color: var(--branco);
+    font-family: var(--fonte-titulo);
+    font-size: clamp(1.35rem, 2.5vw, 1.9rem);
+    font-weight: 400;
+}
+
+.video-curto-player {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: min(85vh, 900px);
+    height: auto;
+    margin-inline: auto;
+    border: 3px solid var(--amarelo);
+    border-radius: 12px;
+    background: #000;
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
 /* Rodapé */
 .rodape {
     display: flex;
@@ -1996,7 +2028,7 @@ button:focus-visible,
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .saberes-grade {
+    .registro-grade {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
@@ -2046,15 +2078,15 @@ button:focus-visible,
         scroll-margin-top: 170px;
     }
 
-    .saberes {
+    .registro {
         padding-inline: 16px;
     }
 
-    .saberes .bandeirinhas {
+    .registro .bandeirinhas {
         margin-top: -36px;
     }
 
-    .saberes .bandeirinhas-rodape {
+    .registro .bandeirinhas-rodape {
         margin-top: 24px;
         margin-bottom: -36px;
     }
@@ -2141,15 +2173,15 @@ button:focus-visible,
         flex-direction: column;
     }
 
-    .saberes-grade {
+    .registro-grade {
         grid-template-columns: 1fr;
     }
 
-    .saberes-titulo {
+    .registro-titulo {
         gap: 12px;
     }
 
-    .saberes-icone {
+    .registro-icone {
         width: 44px;
         height: 44px;
     }
@@ -2173,6 +2205,10 @@ button:focus-visible,
         padding-inline: 16px;
     }
 
+    .video-curto {
+        margin-top: 28px;
+    }
+
     .video-play {
         padding: 10px 16px;
         font-size: 0.95rem;
@@ -2182,16 +2218,16 @@ button:focus-visible,
         width: 100%;
     }
 
-    .saberes-modal {
+    .registro-modal {
         padding: 18px;
     }
 
-    .saberes-modal-corpo {
+    .registro-modal-corpo {
         grid-template-columns: 1fr;
         gap: 16px;
     }
 
-    .saberes-modal-img {
+    .registro-modal-img {
         height: 220px;
     }
 
@@ -2227,12 +2263,12 @@ button:focus-visible,
     .spotify-btn,
     .video-play,
     .voltar-topo,
-    .saberes-card,
-    .saberes-cartao-acao,
-    .saberes-cartao-foto,
-    .saberes-filtro,
-    .saberes-modal-fechar,
-    .saberes-modal-seta {
+    .registro-card,
+    .registro-cartao-acao,
+    .registro-cartao-foto,
+    .registro-filtro,
+    .registro-modal-fechar,
+    .registro-modal-seta {
         transition: none;
     }
 }
