@@ -1103,7 +1103,7 @@ button:focus-visible,
 
 /* Modal de detalhes */
 .registro-modal {
-    position: relative;
+    position: fixed;
     width: min(900px, 92vw);
     max-width: 92vw;
     max-height: 88vh;
