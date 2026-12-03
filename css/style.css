@@ -1439,7 +1439,9 @@ button:focus-visible,
 
 .mapa-wrapper {
     border-radius: 12px;
-    overflow: hidden;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
     background: var(--agenda-branco);
 }
 
@@ -1485,11 +1487,30 @@ button:focus-visible,
     stroke-linecap: round;
 }
 
+.mapa-rotulos {
+    opacity: 1;
+    transition: opacity 0.25s ease;
+}
+
+.modo-esquematico .mapa-rotulos {
+    opacity: 0;
+}
+
 .mapa-rotulos text {
-    fill: #475569;
+    fill: #1e40af;
     font-family: var(--fonte-texto);
-    font-size: 10px;
+    font-size: 12px;
     font-weight: 800;
+    paint-order: stroke fill;
+    stroke: var(--agenda-branco);
+    stroke-width: 3px;
+    stroke-linejoin: round;
+}
+
+.mapa-rotulo-fundo {
+    fill: var(--agenda-branco);
+    stroke: #bfdbfe;
+    stroke-width: 1;
 }
 
 .rota-apoio {
@@ -1554,10 +1575,18 @@ button:focus-visible,
     font-size: 16px;
     font-weight: 800;
     text-anchor: middle;
+    paint-order: stroke fill;
+    stroke: var(--agenda-branco);
+    stroke-width: 3px;
+    stroke-linejoin: round;
 }
 
 .ponto-rota.ativo .ponto-rotulo {
     fill: #001a8f;
+}
+
+.ponto-rotulo--termino {
+    text-anchor: end;
 }
 
 .detalhe-ponto {
@@ -1606,6 +1635,7 @@ button:focus-visible,
     .etapa-item,
     .mapa-alternar,
     .mapa-urbano-bg,
+    .mapa-rotulos,
     .ponto-marcador {
         transition: none;
     }
@@ -2174,6 +2204,10 @@ button:focus-visible,
     .agenda-mapa-cabecalho {
         align-items: flex-start;
         flex-direction: column;
+    }
+
+    .mapa-svg {
+        min-width: 520px;
     }
 
     .registro-grade {

@@ -425,12 +425,12 @@
             <button class="mapa-alternar" id="alternar-mapa" type="button" aria-pressed="false">Ver Esquemático</button>
           </div>
           <div class="mapa-wrapper">
-            <svg class="mapa-svg" viewBox="0 0 600 320" role="img" aria-labelledby="mapa-titulo mapa-descricao">
+            <svg class="mapa-svg" viewBox="-16 -12 632 344" role="img" aria-labelledby="mapa-titulo mapa-descricao">
               <title id="mapa-titulo">Mapa do percurso do cortejo</title>
               <desc id="mapa-descricao">Roteiro ilustrativo da Praça da República até a Praça Waldemar Henrique.</desc>
               <g class="mapa-urbano-bg" aria-hidden="true">
-                <rect class="mapa-base" x="0" y="0" width="600" height="320" rx="14"></rect>
-                <path class="mapa-orla" d="M 0 38 Q 160 20, 320 46 T 600 32 L 600 0 L 0 0 Z"></path>
+                <rect class="mapa-base" x="-16" y="-12" width="632" height="344" rx="14"></rect>
+                <path class="mapa-orla" d="M -16 38 Q 160 20, 320 46 T 616 32 L 616 -12 L -16 -12 Z"></path>
                 <rect class="mapa-praca" x="55" y="222" width="90" height="58" rx="10"></rect>
                 <rect class="mapa-praca" x="500" y="44" width="88" height="58" rx="10"></rect>
                 <g class="mapa-quarteiroes">
@@ -447,12 +447,6 @@
                   <line x1="322" y1="50" x2="322" y2="290"></line>
                   <line x1="468" y1="48" x2="468" y2="290"></line>
                 </g>
-                <g class="mapa-rotulos">
-                  <text x="100" y="262">Praça da República</text>
-                  <text x="30" y="120">Av. Presidente Vargas</text>
-                  <text x="332" y="192">Rua Municipalidade</text>
-                  <text x="544" y="122">Praça Waldemar Henrique</text>
-                </g>
               </g>
               <path class="rota-apoio" d="M90 250 C160 230 170 130 260 150 S380 240 450 180 S520 70 550 70"></path>
               <path class="rota-linha" d="M90 250 C160 230 170 130 260 150 S380 240 450 180 S520 70 550 70"></path>
@@ -460,6 +454,13 @@
                 <polygon points="176,198 192,184 188,202"></polygon>
                 <polygon points="356,216 372,202 368,220"></polygon>
                 <polygon points="496,122 512,108 508,126"></polygon>
+              </g>
+              <g class="mapa-rotulos" aria-hidden="true">
+                <text x="85" y="210" text-anchor="middle">Praça da República</text>
+                <text x="30" y="120">Av. Presidente Vargas</text>
+                <rect class="mapa-rotulo-fundo" x="286" y="179" width="143" height="23" rx="5"></rect>
+                <text x="301" y="192">Rua Municipalidade</text>
+                <text x="596" y="30" text-anchor="end">Praça Waldemar Henrique</text>
               </g>
               <g class="ponto-rota ponto-rota--inicio" data-indice="0" tabindex="0" role="button" aria-label="Início: Praça da República, 08h00">
                 <circle class="ponto-marcador" cx="90" cy="250" r="16"></circle>
@@ -469,17 +470,17 @@
               <g class="ponto-rota" data-indice="1" tabindex="0" role="button" aria-label="Passagem 1">
                 <circle class="ponto-marcador ponto-marcador--passagem" cx="260" cy="150" r="14"></circle>
                 <circle class="ponto-alvo" cx="260" cy="150" r="24"></circle>
-                <text class="ponto-rotulo" x="260" y="124">Passagem 1</text>
+                <text class="ponto-rotulo" x="260" y="122">Passagem 1</text>
               </g>
               <g class="ponto-rota" data-indice="2" tabindex="0" role="button" aria-label="Passagem 2">
                 <circle class="ponto-marcador ponto-marcador--passagem" cx="450" cy="180" r="14"></circle>
                 <circle class="ponto-alvo" cx="450" cy="180" r="24"></circle>
-                <text class="ponto-rotulo" x="450" y="216">Passagem 2</text>
+                <text class="ponto-rotulo" x="505" y="214">Passagem 2</text>
               </g>
               <g class="ponto-rota ponto-rota--termino" data-indice="3" tabindex="0" role="button" aria-label="Término: Praça Waldemar Henrique">
                 <circle class="ponto-marcador" cx="550" cy="70" r="16"></circle>
                 <circle class="ponto-alvo" cx="550" cy="70" r="26"></circle>
-                <text class="ponto-rotulo" x="550" y="42">Término</text>
+                <text class="ponto-rotulo ponto-rotulo--termino" x="500" y="76">Término</text>
               </g>
             </svg>
           </div>
