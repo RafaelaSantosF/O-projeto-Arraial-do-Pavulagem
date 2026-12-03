@@ -1979,6 +1979,12 @@ button:focus-visible,
     height: 22px;
 }
 
+@media (min-width: 769px) {
+    .rodape-conteudo {
+        padding-right: 80px;
+    }
+}
+
 /* Voltar ao topo */
 .voltar-topo {
     position: fixed;
