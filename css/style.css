@@ -13,9 +13,9 @@
     --sombra-hover: 0 16px 32px rgba(0, 23, 226, 0.18);
     --gap-secao: 56px;
     --foco: #ffeb3b;
-    --fonte-titulo: 'Shrikhand', cursive;
-    --fonte-texto: 'Plus Jakarta Sans', sans-serif;
-    --tracking-titulo: 0.5px;
+    --fonte-titulo: 'Fredoka', sans-serif;
+    --fonte-texto: 'Nunito', sans-serif;
+    --tracking-titulo: 0;
 }
 
 * {
@@ -40,9 +40,9 @@ body {
 
 h1, h2 {
     font-family: var(--fonte-titulo);
-    font-weight: 400;
+    font-weight: 700;
     line-height: 1.15;
-    letter-spacing: 0.5px;
+    letter-spacing: var(--tracking-titulo);
     text-transform: none;
     text-wrap: balance;
 }
@@ -139,11 +139,11 @@ button:focus-visible,
 .marca-nome {
     margin: 0;
     color: var(--amarelo);
-    font-family: 'Shrikhand', cursive;
+    font-family: var(--fonte-titulo);
     font-size: clamp(1.1rem, 2.4vw, 1.65rem);
-    font-weight: 400;
+    font-weight: 700;
     line-height: 1.1;
-    letter-spacing: 0.5px;
+    letter-spacing: var(--tracking-titulo);
     text-transform: none;
     text-shadow: 0 1px 0 rgba(0, 0, 0, 0.08);
 }
@@ -276,16 +276,14 @@ button:focus-visible,
 .banner-titulo {
     margin: 0;
     color: var(--amarelo);
-    font-family: 'Shrikhand', cursive;
+    font-family: var(--fonte-titulo);
     font-size: clamp(2.2rem, 5.6vw, 4rem);
-    font-weight: 400;
-    line-height: 1.05;
-    letter-spacing: 0.5px;
+    font-weight: 700;
+    line-height: 1.08;
+    letter-spacing: var(--tracking-titulo);
     text-transform: none;
     text-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
     display: inline-block;
-    transform: rotate(-1deg);
-    transform-origin: center;
 }
 
 .banner-subtitulo {
@@ -328,11 +326,11 @@ button:focus-visible,
 
 .secao h2 {
     margin: 0 0 0.75em;
-    font-family: 'Shrikhand', cursive;
+    font-family: var(--fonte-titulo);
     font-size: clamp(1.9rem, 3.6vw, 2.75rem);
-    font-weight: 400;
+    font-weight: 700;
     line-height: 1.15;
-    letter-spacing: 0.5px;
+    letter-spacing: var(--tracking-titulo);
     text-transform: none;
     color: var(--azul);
 }
@@ -435,10 +433,10 @@ button:focus-visible,
     background: var(--percurso-amarelo);
     box-shadow: 0 4px 0 var(--percurso-azul);
     color: var(--percurso-azul);
-    font-family: 'Shrikhand', cursive;
+    font-family: var(--fonte-titulo);
     font-size: clamp(1.2rem, 2.6vw, 1.7rem);
-    font-weight: 400;
-    letter-spacing: 0.5px;
+    font-weight: 700;
+    letter-spacing: var(--tracking-titulo);
     text-align: center;
     text-transform: none;
 }
@@ -1105,6 +1103,7 @@ button:focus-visible,
 
 /* Modal de detalhes */
 .registro-modal {
+    position: relative;
     width: min(900px, 92vw);
     max-width: 92vw;
     max-height: 88vh;
@@ -1113,8 +1112,9 @@ button:focus-visible,
     padding: 24px;
     border: 3px solid var(--amarelo);
     border-radius: 18px;
-    background: var(--branco);
-    color: var(--azul);
+    background: #fff;
+    color: var(--texto);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.45);
 }
 
 .registro-modal[open] {
@@ -1182,7 +1182,7 @@ button:focus-visible,
 .registro-modal-fechar,
 .registro-modal-seta {
     position: absolute;
-    display: flex;
+    display: inline-flex;
     align-items: center;
     justify-content: center;
     width: 46px;
@@ -1214,6 +1214,9 @@ button:focus-visible,
 .registro-modal-fechar {
     top: 14px;
     right: 14px;
+    font-size: 2rem;
+    line-height: 0;
+    padding-bottom: 2px;
 }
 
 .registro-modal-seta {
@@ -1865,7 +1868,7 @@ button:focus-visible,
     color: var(--branco);
     font-family: var(--fonte-titulo);
     font-size: clamp(1.35rem, 2.5vw, 1.9rem);
-    font-weight: 400;
+    font-weight: 700;
 }
 
 .video-curto-player {
@@ -2220,6 +2223,12 @@ button:focus-visible,
 
     .registro-modal {
         padding: 18px;
+        padding-top: 56px;
+    }
+
+    .registro-modal-fechar {
+        top: 10px;
+        right: 10px;
     }
 
     .registro-modal-corpo {

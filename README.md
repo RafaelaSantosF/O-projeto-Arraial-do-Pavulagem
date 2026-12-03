@@ -62,7 +62,7 @@ O projeto consiste em uma página única, estática, acessível e responsiva, qu
 | CSS3 | Estilização, responsividade e animações |
 | JavaScript (ES6+) | Interatividade e manipulação do DOM |
 | SVG | Mapa interativo do percurso |
-| Google Fonts | Tipografia Shrikhand e Plus Jakarta Sans |
+| Google Fonts | Tipografia Fredoka e Nunito |
 | Git e GitHub | Versionamento e hospedagem do código |
 | VS Code | Ambiente de desenvolvimento |
 | Live Server | Execução local do projeto |
