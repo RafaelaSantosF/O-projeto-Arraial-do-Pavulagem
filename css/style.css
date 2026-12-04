@@ -3,8 +3,8 @@
     --azul: #0017e2;
     --amarelo: #fcec05;
     --branco: #ffffff;
-    --texto: #182033;
-    --texto-suave: #3f4a63;
+    --texto: #2B3445;
+    --texto-suave: #475569;
     --fundo-claro: #f5f5fb;
     --fundo-historia: #f8fafc;
     --fundo-azul: #e9edff;
@@ -14,7 +14,8 @@
     --gap-secao: 56px;
     --foco: #ffeb3b;
     --fonte-titulo: 'Fredoka', sans-serif;
-    --fonte-texto: 'Nunito', sans-serif;
+    --fonte-titulo-card: 'Nunito', sans-serif;
+    --fonte-texto: 'Plus Jakarta Sans', 'Segoe UI', sans-serif;
     --tracking-titulo: 0;
 }
 
@@ -48,17 +49,24 @@ h1, h2 {
 }
 
 h3, h4 {
-    font-family: var(--fonte-texto);
+    font-family: var(--fonte-titulo-card);
     font-weight: 700;
     line-height: 1.35;
     letter-spacing: 0;
     text-wrap: balance;
 }
 
-p, li {
+p {
+    margin: 0 0 1.25rem;
+    font-weight: 400;
+    line-height: 1.7;
+    text-wrap: pretty;
+}
+
+li {
     margin: 0 0 1em;
     font-weight: 400;
-    line-height: 1.75;
+    line-height: 1.7;
     text-wrap: pretty;
 }
 
@@ -317,8 +325,9 @@ button:focus-visible,
 }
 
 .secao p {
+    max-width: 65ch;
     font-size: clamp(1rem, 1.1vw, 1.075rem);
-    line-height: 1.75;
+    line-height: 1.7;
     color: var(--texto-suave);
 }
 
@@ -427,10 +436,11 @@ button:focus-visible,
 }
 
 .percurso-subtitulo {
-    margin: 0;
-    color: #26315a;
-    font-size: 0.95rem;
-    line-height: 1.5;
+    max-width: 65ch;
+    margin: 0 auto;
+    color: #475569;
+    font-size: 1rem;
+    line-height: 1.6;
 }
 
 .sr-only {
@@ -695,7 +705,7 @@ button:focus-visible,
 .historia-texto {
     grid-area: texto;
     display: grid;
-    gap: 14px;
+    gap: 0;
     margin: 0;
 }
 
@@ -725,11 +735,15 @@ button:focus-visible,
 }
 
 .historia-texto p {
-    max-width: 62ch;
-    margin: 0;
+    max-width: 65ch;
+    margin: 0 0 1.25rem;
     color: var(--texto-suave);
-    font-size: 1.02rem;
-    line-height: 1.8;
+    font-size: 1.125rem;
+    line-height: 1.7;
+}
+
+.historia-texto p:last-child {
+    margin-bottom: 0;
 }
 
 .historia-texto strong {
@@ -774,15 +788,15 @@ button:focus-visible,
 .percurso-card {
     position: relative;
     display: flex;
-    height: 210px;
+    min-height: 210px;
     flex-direction: column;
     align-items: flex-start;
-    padding: 18px 18px 14px;
+    padding: 20px 20px 16px;
     border: 2px solid var(--percurso-azul);
     border-radius: 16px;
     background: var(--percurso-superficie);
     box-shadow: 0 10px 24px rgba(31, 45, 82, 0.1);
-    opacity: 0.72;
+    opacity: 0.85;
     transform: scale(0.95);
     transition: opacity 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
     cursor: pointer;
@@ -821,7 +835,7 @@ button:focus-visible,
     background: var(--percurso-azul);
     color: var(--percurso-amarelo);
     font-family: var(--fonte-texto);
-    font-size: 0.76rem;
+    font-size: 0.8125rem;
     font-weight: 700;
     line-height: 1;
     letter-spacing: 0.04em;
@@ -829,30 +843,30 @@ button:focus-visible,
 }
 
 .percurso-card h4 {
-    margin: 10px 0 6px;
+    margin: 10px 0 8px;
     color: var(--percurso-azul);
-    font-family: var(--fonte-texto);
-    font-size: 0.92rem;
+    font-family: var(--fonte-titulo-card);
+    font-size: 1rem;
     font-weight: 700;
     line-height: 1.35;
 }
 
 .percurso-card p {
-    margin: 0 0 10px;
-    color: #34406a;
-    font-size: 0.8rem;
+    margin: 0 0 12px;
+    color: #475569;
+    font-size: 0.9375rem;
     line-height: 1.55;
 }
 
 .percurso-card-acao {
     margin-top: auto;
-    padding: 7px 12px;
+    padding: 8px 14px;
     border: 2px solid var(--percurso-azul);
     border-radius: 999px;
     background: var(--percurso-amarelo);
     color: var(--percurso-azul);
     font-family: var(--fonte-texto);
-    font-size: 0.78rem;
+    font-size: 0.875rem;
     font-weight: 700;
     cursor: pointer;
     transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
@@ -963,10 +977,11 @@ button:focus-visible,
     box-shadow: 0 0 0 5px rgba(0, 23, 226, 0.65);
 }
 
-.registro-contador {
+.registro .registro-contador {
     margin: 16px 0 0;
     color: rgba(255, 255, 255, 0.92);
-    font-size: 0.88rem;
+    font-size: 0.95rem;
+    font-weight: 600;
 }
 
 .registro-grade {
@@ -1041,7 +1056,7 @@ button:focus-visible,
 }
 
 .registro-cartao-titulo {
-    font-family: var(--fonte-texto);
+    font-family: var(--fonte-titulo-card);
     font-size: clamp(0.95rem, 1.5vw, 1.25rem);
     font-weight: 700;
     line-height: 1.25;
@@ -1150,7 +1165,7 @@ button:focus-visible,
 
 .registro-modal-texto h3 {
     margin: 0 0 14px;
-    font-family: var(--fonte-texto);
+    font-family: var(--fonte-titulo-card);
     font-size: clamp(1.35rem, 2.6vw, 1.9rem);
     font-weight: 700;
     line-height: 1.3;
@@ -1159,9 +1174,9 @@ button:focus-visible,
 
 .registro-modal-descricao {
     margin: 0;
-    color: #3f4a63;
+    color: #475569;
     font-size: 1rem;
-    line-height: 1.75;
+    line-height: 1.7;
 }
 
 .registro-modal-fechar,
@@ -1250,7 +1265,7 @@ button:focus-visible,
     align-content: start;
     gap: 5px;
     min-height: 118px;
-    padding: 16px 18px;
+    padding: 18px 20px;
     border: 2px solid var(--agenda-borda);
     border-top: 5px solid var(--agenda-azul);
     border-radius: 12px;
@@ -1264,14 +1279,14 @@ button:focus-visible,
 .agenda-resumo-etiqueta {
     color: var(--agenda-azul);
     font-family: var(--fonte-texto);
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.08em;
     text-transform: uppercase;
 }
 
 .agenda-resumo-item strong {
-    color: #0f172a;
+    color: #2B3445;
     font-family: var(--fonte-texto);
     font-size: 0.98rem;
     font-weight: 700;
@@ -1281,7 +1296,7 @@ button:focus-visible,
 
 .agenda-resumo-valor {
     color: #475569;
-    font-size: 0.84rem;
+    font-size: 0.9375rem;
     line-height: 1.55;
 }
 
@@ -1294,7 +1309,7 @@ button:focus-visible,
 
 .agenda-lista,
 .agenda-mapa {
-    padding: 24px;
+    padding: 28px;
     border: 2px solid var(--agenda-borda);
     border-radius: 16px;
     background: var(--agenda-branco);
@@ -1305,7 +1320,7 @@ button:focus-visible,
 .agenda-mapa h3 {
     margin: 0;
     color: var(--agenda-azul);
-    font-family: var(--fonte-texto);
+    font-family: var(--fonte-titulo-card);
     font-size: 1.05rem;
     font-weight: 700;
     line-height: 1.35;
@@ -1341,7 +1356,7 @@ button:focus-visible,
 
 .agenda-etapas {
     display: grid;
-    gap: 12px;
+    gap: 14px;
     margin: 20px 0 0;
     padding: 0;
     list-style: none;
@@ -1369,7 +1384,7 @@ button:focus-visible,
     align-items: flex-start;
     gap: 14px;
     width: 100%;
-    padding: 14px;
+    padding: 18px;
     border: 0;
     background: none;
     color: inherit;
@@ -1406,19 +1421,21 @@ button:focus-visible,
 
 .etapa-conteudo {
     display: grid;
-    gap: 4px;
+    gap: 6px;
 }
 
 .etapa-titulo {
     color: var(--agenda-azul);
-    font-size: 0.95rem;
-    font-weight: 800;
+    font-family: var(--fonte-titulo-card);
+    font-size: 1rem;
+    font-weight: 700;
     line-height: 1.35;
 }
 
 .etapa-texto {
+    max-width: 65ch;
     color: #475569;
-    font-size: 0.88rem;
+    font-size: 0.9375rem;
     line-height: 1.55;
 }
 
@@ -1635,15 +1652,15 @@ button:focus-visible,
 .album-destaque {
     --album-azul: #0029ff;
     --album-amarelo: #ffd600;
-    --album-texto: #334155;
-    --album-texto-forte: #1f2937;
+    --album-texto: #475569;
+    --album-texto-forte: #2B3445;
     display: grid;
     grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
     gap: 28px;
     align-items: start;
     margin-top: 24px;
     margin-bottom: 32px;
-    padding: 24px;
+    padding: 28px;
     border: 2px solid rgba(0, 41, 255, 0.16);
     border-radius: 16px;
     background: var(--branco);
@@ -1677,14 +1694,14 @@ button:focus-visible,
     background: var(--album-amarelo);
     color: var(--album-azul);
     font-family: var(--fonte-texto);
-    font-size: 0.82rem;
+    font-size: 0.875rem;
     font-weight: 700;
 }
 
 .album-info h3 {
     margin: 0 0 8px;
     color: var(--album-azul);
-    font-family: var(--fonte-texto);
+    font-family: var(--fonte-titulo-card);
     font-size: clamp(1.35rem, 2.5vw, 1.7rem);
     font-weight: 700;
     line-height: 1.3;
@@ -1701,8 +1718,10 @@ button:focus-visible,
 }
 
 .album-info > p {
-    color: #2f3ea8;
-    line-height: 1.75;
+    max-width: 62ch;
+    margin-bottom: 1.25rem;
+    color: #475569;
+    line-height: 1.7;
 }
 
 .album-vocais,
@@ -1870,7 +1889,7 @@ button:focus-visible,
     max-width: 60ch;
     color: rgba(255, 255, 255, 0.93);
     font-size: 1.02rem;
-    line-height: 1.75;
+    line-height: 1.7;
 }
 
 .video-curto {
@@ -1899,10 +1918,11 @@ button:focus-visible,
     box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
 }
 
-.video-curto-fallback {
-    margin: 14px 0 0;
-    color: rgba(255, 255, 255, 0.88);
-    font-size: 0.92rem;
+.video-secao .video-curto-fallback {
+    max-width: 65ch;
+    margin: 14px auto 0;
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
     line-height: 1.6;
     text-align: center;
 }
@@ -2176,6 +2196,10 @@ button:focus-visible,
         padding-bottom: 22px;
     }
 
+    .historia-texto p {
+        font-size: 1.0625rem;
+    }
+
     .percurso-painel {
         padding: 24px 16px 32px;
     }
@@ -2212,6 +2236,11 @@ button:focus-visible,
     .agenda-grid,
     .agenda-resumo {
         grid-template-columns: 1fr;
+    }
+
+    .agenda-lista,
+    .agenda-mapa {
+        padding: 20px;
     }
 
     .agenda-mapa-cabecalho {
