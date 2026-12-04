@@ -166,6 +166,15 @@ if (videoMoldura) {
   }
 }
 
+const videoCurto = document.querySelector('.video-curto-player');
+const videoCurtoFallback = document.querySelector('.video-curto-fallback');
+
+if (videoCurto && videoCurtoFallback) {
+  videoCurto.addEventListener('error', () => {
+    videoCurtoFallback.hidden = false;
+  });
+}
+
 const filtrosRegistro = Array.from(document.querySelectorAll('.registro-filtro'));
 const cardsRegistro = Array.from(document.querySelectorAll('.registro-grade .registro-card'));
 const modalRegistro = document.querySelector('.registro-modal');
